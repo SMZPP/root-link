@@ -1,71 +1,775 @@
 {
-  "updated": "2026-11-28T11:22:00.551583+09:00",
+  "updated": "2026-11-29T09:55:41.487862+09:00",
   "articles": [
     {
-      "id": "0ae059d05633",
-      "title": "Ideogram 4.0徹底解説：誤字ゼロの2Kポスタータイポグラフィ設計・背景除去＆超解像パイプライン・クレジット経済性",
-      "summary": "Lukas Vogel · Applied Research Editor · 公開日 2026-11-28 TLDR Ideogram 4 のグリフ精度タイポグラフィエンジン、内蔵2Kアップスケールおよび背景除去（Remove Background）ツール、…",
+      "id": "107ae4cab184",
+      "title": "Muse＋OpenCode によるソースコード・セキュリティ診断",
+      "summary": "概要 Anthropic のセキュリティ診断製品「Claude Security」の方式の流れ（脅威モデル→探索→反証検証→重大度・CWE・確信度つき報告）を、手元にある汎用の AI エージェントの組み合わせ（Muse の統括と、OpenCode の複数モデル…",
       "source": "Qiita",
       "source_url": "https://qiita.com",
-      "url": "https://qiita.com/yoxi957/items/e2452d7fec39a9d72359",
-      "category": "研究",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T11:06:32+09:00"
-    },
-    {
-      "id": "0836539baf97",
-      "title": "pi が Google AI Ultra 接続 PR 提出など、11/28 の AI ニュースなど、11/28 の AI ニュース",
-      "summary": "開発に関わる AI のニュースを毎朝まとめています。各項目の最後に出典へのリンクを付けています。 2026年11月28日更新。今日は 10 本です。 今日の 3 本 pi、Google AI Ultra 接続の PR を提出 OpenAI、Apple を営業秘…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/xdaily/items/d353cfdc33aaad3355aa",
-      "category": "その他",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T10:49:24+09:00"
-    },
-    {
-      "id": "bfa50e63ef8a",
-      "title": "AIが書いたコードをレビューするときに気をつけていること",
-      "summary": "導入 AIが生成したコードをそのままマージして、後でバグに悩まされたことはありませんか？ 最近はChatGPTやGitHub Copilotなどが当たり前のように使われ、手元に「それっぽい実装」が一瞬で手に入る時代になりました。便利な反面、レビューのときに何を…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/NekoByte/items/acdc3b334d44d855c3c5",
+      "url": "https://qiita.com/SH2/items/bec32d05bcf8a8e2ba30",
       "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T10:39:17+09:00"
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:37:32+09:00"
     },
     {
-      "id": "0cae0df32769",
-      "title": "自律開発の3段階権限設計（AIにどこまで任せるか）",
-      "summary": "はじめに AIエージェントに開発を任せる場合、「どこまで自動で進めてよいか」は重要な設計判断です。要件定義だけ人間が確認したい場合もあれば、全自動で進めてほしい場合もあります。 本記事では、AIによる開発パイプラインの自律度を3段階で制御する権限設計（Auth…",
+      "id": "aa9699f965d7",
+      "title": "ZAICO「在庫管理DX 10年変化レポート」、在庫管理の6割超がいまもExcel｜受注・在庫・出荷をシステムでつなぐ3ステップ",
+      "summary": "ZAICO「在庫管理DX 10年変化レポート」、在庫管理の6割超がいまもExcel｜受注・在庫・出荷をシステムでつなぐ3ステップ 本記事は、株式会社DnD（https://dnd-inc.jp）のコラムを一部編集して掲載しています。 初出: https://d…",
       "source": "Qiita",
       "source_url": "https://qiita.com",
-      "url": "https://qiita.com/fukukei23/items/4e40182419fb7ed64766",
+      "url": "https://qiita.com/DnD-inc/items/24cc450c497e395fc97b",
       "category": "その他",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T10:34:48+09:00"
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:24:53+09:00"
     },
     {
-      "id": "5a9671cd972e",
-      "title": "Claude DesktopのST・FHマクロで「検証済み」をスクリプトの出力に置き換える——文字数・コードフェンス・他言語構文の機械検査",
-      "summary": "Claude DesktopにSTやFHマクロ、記事の原稿を書かせるとき、回答に「検証済み」「問題ありません」とだけ書かれても、何をどこまで確かめたのかはこちらからは見えない。この連載の#16で、出力に現れない検証は行われていないものとして扱う、という常時規則…",
+      "id": "0a9bdf82a1a2",
+      "title": "LLMのハルシネーションを低減するアーキテクチャパターンとPython実装例",
+      "summary": "LLM（大規模言語モデル）をシステムに組み込む際、最大の課題の一つとなるのが「存在しない事実を自信満々に回答する」ハルシネーションの制御です。本記事では、単なるプロンプト調整にとどまらず、システム設計の観点からハルシネーションを低減するための実務的なアーキテク…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/blinkgroup_jp/items/8178938cb84971835ef9",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:22:01+09:00"
+    },
+    {
+      "id": "bc81f703f66a",
+      "title": "コーディングデータの爆発的市場",
+      "summary": "AIコーディングデータ市場およびその経済・エコシステムの動向について、提供されたソースでは年間数十億ドル（Multi-Billion Dollar）規模に急拡大している巨大市場の構造が説明されています。 フロンティアAIラボ（OpenAI、Anthropic、…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/maskot1977/items/db39a4d8a955c933b946",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:13:25+09:00"
+    },
+    {
+      "id": "93fbb91755e3",
+      "title": "【群雄割拠】Codex・Claude Code・Antigravityの特徴を改めて整理する",
+      "summary": "はじめに 今までキャンペーンで半額になっていたGoogle AI Proを契約していましたが、 2026年11月24日付けで有効期限が切れてしまいました。 そのままGeminiを使い続けてもよかったのですが、この機会に3大AI（ChatGPT・Claude・G…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/gentarou/items/2a09929f72cdf07b99ed",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:07:22+09:00"
+    },
+    {
+      "id": "1ab1f0758a23",
+      "title": "PM×LLM時代の必読技術書4選",
+      "summary": "はじめに プロダクトマネージャーとして働き始めて数年、自分のチームにもLLMを活用した機能開発の波が押し寄せてきた。PRDの下書きをChatGPTに任せるメンバーが増え、プロトタイプの立ち上がりは明らかに速くなった。だが同時に、奇妙な問題も起き始めた。AIが生…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/m_komatsu/items/7aa0612045353a01d234",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:04:46+09:00"
+    },
+    {
+      "id": "ba3640ffebdf",
+      "title": "ML基盤からRAGまで実践技術書5選",
+      "summary": "はじめに 去年、社内向けのRAGシステムを開発したときのことだ。LLMのAPI呼び出し部分は半日で動いた。だが、そこから先が長かった。検索精度が出ない、評価の仕組みがない、データパイプラインが壊れやすい。結局、プロトタイプから本番投入まで3ヶ月以上かかった。 …",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/koukyo/items/3cb60b1ed260e2cbd3da",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T09:02:25+09:00"
+    },
+    {
+      "id": "ed6259963803",
+      "title": "文書の「中身で探す」コストを、検索のたびに払わない形にできるか ― Databricks での見通し",
+      "summary": "1. 場面と課題 文書の置き場所は分かっている。ところが、あるキーワードを含む文書を探そうとすると、必要な情報が得られない。 検索はしてみたが、ヒットした文書の内容がキーワードに見合わない ファイル名と中身がずれていて、どれが目的の文書か分からない 結局、1件…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/yomogi_enginner/items/9136687e09d860ccc8fa",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T08:06:10+09:00"
+    },
+    {
+      "id": "d88642ad6dca",
+      "title": "延期のお知らせが来ても、前の予定は消えなかった：Gemini 4 Neon に「直す・消す」を任せられるか試した",
+      "summary": "わが家では、学校や幼稚園のお便りをスキャンして自宅の NAS に入れ、Gemini に行事と持ち物を取り出させています。取り出した予定はカレンダーに入り、前の日の夜にスマホへお知らせが届きます。 前の記事「締切だけ、もう一度読ませる」では、締切の拾い漏れを安い…",
       "source": "Zenn.dev",
       "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kensho_ya/articles/lint-scripts-machine-verification-st-fh",
+      "url": "https://zenn.dev/hiroyamayu/articles/gemini-4-neon-change-notice",
       "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T10:09:06+09:00"
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T08:00:06+09:00"
     },
     {
-      "id": "4a702dd5acb8",
-      "title": "【LLMのしくみ入門 第1回】大規模言語モデルとは何か ―「次の言葉を予測する」だけで、なぜここまでできるのか",
-      "summary": "この連載は、書籍『LLM 生成AIのしくみ』（LLM Primerシリーズ 第1巻）の各章を、Qiita向けに読みやすく書き直したものです。今回は第1章「大規模言語モデルとは何か」。数式はほとんど使いません。 ChatGPTやClaudeのようなチャットAIを…",
+      "id": "b22e6c8f6ddb",
+      "title": "Codex の対話画面に貼った API キーは ~/.codex/history.jsonl に平文で残る：codex delete 後も残り、history.persistence=none なら history.jsonl は作られなかった（Codex CLI 0.172.0で確認）",
+      "summary": "先に結論 Codex CLI の対話画面（codex または codex 'プロンプト'）に API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 対話画面に貼る（起動時の引数..…",
       "source": "Qiita",
       "source_url": "https://qiita.com",
-      "url": "https://qiita.com/syantien/items/b4779d22386d477756bf",
+      "url": "https://qiita.com/supportapp3/items/55f1db682b80365426ea",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T07:02:44+09:00"
+    },
+    {
+      "id": "6c2b49f06ed4",
+      "title": "AIエージェント導入は1タスクから：小さく始めて広げる段階設計と、広げる判断の測り方",
+      "summary": "AIエージェントを導入するとき、最初から「この業務を全部任せよう」とすると失敗しやすいです。理由は単純で、任せ方の問題（指示の不足、確認の不足、戻し方の未整備）が、対象の広さに比例して一気に出るからです。問題が1つずつ出るなら直せますが、10個同時に出ると、ど…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/aletheia_jp/articles/1f0a5114711979",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T06:04:23+09:00"
+    },
+    {
+      "id": "931edfcac5e4",
+      "title": "KADOKAWAヨメルバの会員調査、子どもの生成AI使用経験は中学生で85.9%",
+      "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 KADOKAWAが運営する子どもと保護者向けのWebサイト「ヨメルバ」は2026年11月27日(金)、会員に生成AI (ChatGPTやGeminiのように、質問を書くと答えや文章を…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/quotidia/items/b5807dce3cc48ca29825",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T06:01:07+09:00"
+    },
+    {
+      "id": "2023a94a0469",
+      "title": "Kotlinでは型で縛られたのに、Swiftではどうなる。Optionalとguardにベテランが戸惑った話",
+      "summary": "連載『C言語育ちのベテランが、AI片手にKotlinとSwiftを学んだ記録』第5回 第2回で書いたKotlinのnull安全に続いて、今回はSwiftのOptionalです。結論を先に書くと、こういうことです。 Swiftにも「値があるかもしれない型」と「必…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/shinchi007/articles/456bd47b183fb5",
+      "category": "規制",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T05:04:48+09:00"
+    },
+    {
+      "id": "dcdff978ae25",
+      "title": "Inkling 2 Miniの仕組み：中間層3周のループ型TransformerとローカルAI",
+      "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow などを開発しま…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/sponge841841/articles/2026-11-21-inkling-2-mini-looped-transformer",
+      "category": "製品",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T03:19:41+09:00"
+    },
+    {
+      "id": "40968e740266",
+      "title": "自分の学習アプリを、自分のAIから読めるようにした — 手元AI接続（MCP）の設計と実装記録",
+      "summary": "タコ太郎は、行政書士試験の学習アプリを個人開発しています。作り手であり、唯一の利用者でもあります。 今回作ったのは、その学習アプリの学習状態を、自分のパーソナルAI（Claude など）から読み出し専用で読めるようにする仕組みです。MCP（Model Cont…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/takotaro/articles/3ef388b95e16b4",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T02:36:31+09:00"
+    },
+    {
+      "id": "d92ec33ebdd0",
+      "title": "機微情報を外部AIに送らないための、入力とAPIの設計",
+      "summary": "こんにちは、k-wadaです。 たとえば来店予約システムにAIを組み込むとき、僕が最初に決めたいのは、顧客に何を入力してもらうかです。予約変更が予約番号と希望日時で済むなら、変更理由を尋ねる必要はありません。「変更理由」という欄を一つ設けるだけで、顧客がそこに…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/legacytoolsdev/articles/0c328923130eec",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T02:15:00+09:00"
+    },
+    {
+      "id": "26c66dc0890c",
+      "title": "さくらのAI Engine×さくらのVPSで構築する「動かし続ける」自律型ログ監視＆インシデント要約基盤",
+      "summary": "LLM APIを活用したプロトタイプ開発は容易になりましたが、実運用において「24時間365日安定して動かし続ける」フェーズでは以下の課題に直面します。 運用コストとレイテンシの予測不能性: サーバーレス構成のコールドスタートや、従量課金APIの無制限な呼び出…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/toma_engineer4/articles/1ee054086c2462",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T02:09:07+09:00"
+    },
+    {
+      "id": "2d434f095448",
+      "title": "Lean と TLA+ の再調査: 形式手法はソフトウェア開発にどう役立ちそうか",
+      "summary": "最近、X で Lean や TLA+ を使ってソフトウェアのバグを見つけた、という投稿をよく見かけるようになりました。 私の形式手法に関する知識は、正直かなり心もとないものです。学生時代に、Prolog を書く機会があり、その流れで Coq（今は Rocq と…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/shoyataguchi/articles/a5f99862f29e7f",
+      "category": "研究",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T01:51:38+09:00"
+    },
+    {
+      "id": "beb4c801df51",
+      "title": "Claude Code スラッシュコマンド大全：組み込みコマンドと同梱スキルの全一覧（2026年11月版）",
+      "summary": "Claude Code に最初から入っているスラッシュコマンドを、公式ドキュメントのコマンド表をもとに一覧にしました。対象は v2.1.332（2026年11月28日時点）です。 コマンドは2種類に分かれます。 組み込みコマンド：CLI に実装された決まった処…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/yukito0616/articles/6b3d285a1565fa",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T01:26:58+09:00"
+    },
+    {
+      "id": "89594c69b504",
+      "title": "Minecraft建築を自動化するプロンプトエンジニアリング",
+      "summary": "写真を1枚渡すと、LLMが実在のお店を Minecraft に建ててくれる Skills を作っています。 最初は色だけ近い箱しか建ちませんでしたが、作り方を少しずつSkillsに足していった結果、Sonnet でも一発で写真に近いお店が建つようになったので、…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/musoukun/articles/b6b8a9910b1ca5",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T01:17:23+09:00"
+    },
+    {
+      "id": "1beb714a3f47",
+      "title": "M4 Mac mini (16GB) で 27B ローカルLLMを +57.4% 高速化・メモリ -90.1% 化したハイブリッド運用",
+      "summary": "本記事は SiliconBench の実測ベンチマークをもとに作成した Zenn ダイジェスト版です。詳細な測定環境・比較表・周辺設計を含む完全版は末尾のリンクから参照できます。 コーディングエージェントや日次収集パイプラインをすべてクラウド API だけで回…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/auto_tool_lab/articles/m4-mac-mini-16gb-27b-llm-hybrid-tuning",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:53:26+09:00"
+    },
+    {
+      "id": "d0f3d809c21a",
+      "title": "Parallel の設定、効くものと効かないもの",
+      "summary": "シリーズ第 1 回（）では、同じ 10 クエリを Parallel と通常の Web 検索に投げ、候補の重なりが小さく、公式文書の発見では Parallel が安定することを確認した。 第 2 回の対象は、Parallel の検索に用意された制御項目（over…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/mt_yutto/articles/a83ed85dcd6cd7",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:50:23+09:00"
+    },
+    {
+      "id": "9a77e4da5d50",
+      "title": "AIが引いた公式の文が、原文にそのままあるか。Pythonで機械的に探す",
+      "summary": "AIに記事を書かせると、公式ページの文を「」で引いてくれます。その「」の中が、原文と一字ちがうことがあります。読点が1つ少ない、語が似た別の語になっている、意味が逆になっている。目で読み比べると、見落とします。 そこで、「」の中身が、原文のファイルにそのままあ…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/uuhai0625/items/36ecf4b1f1a6ce489096",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:32:40+09:00"
+    },
+    {
+      "id": "b4c0c69b23f8",
+      "title": "Parallel を使うと検索はどう変わる？10クエリで正面対決した結果",
+      "summary": "AI エージェントに Web 検索をさせる手段として Parallel Web Systems を使う場合と、使わずに通常の Web 検索で済ませる場合とで、結果はどれだけ違うのか。全 3 回で、同じ条件での実測をもとに切り分ける。第 1 回は正面対決として、…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/mt_yutto/articles/ba71f0ec87e0b2",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:29:36+09:00"
+    },
+    {
+      "id": "7a58b6a8ff9b",
+      "title": "Claude Code・OpenCode の API 費用を半減する実践構成（90% キャッシュ試算＆5時間制限の回避）",
+      "summary": "Claude Code や OpenCode、Codex CLI を実務リポジトリで毎日回していると、次の 2 つの課金の壁にぶつかります。 月額プラン（Pro $20 / Max $100〜$200）の「5 時間制限」と固定費：リファクタリングの佳境で 5 …",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/proxystacks/articles/e37b09a305606c",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:25:17+09:00"
+    },
+    {
+      "id": "8d31950b62a8",
+      "title": "AIの性能が上がるほど歓喜し、そして絶望する",
+      "summary": "2026 年 11 月の Microsoft Ignite 2026 で、Microsoft は従来の Copilot in Office から Office in Copilot への転換を打ち出しました。Word や Excel、PowerPoint の脇…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/ogkj/articles/ai-blackbox-plain-text-and-humanity",
+      "category": "LLM",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:20:59+09:00"
+    },
+    {
+      "id": "dc1d1eba13a4",
+      "title": "他人の SKILL.md や MCP 設定を入れる前に見る4つの形と、正規表現では見えないもの",
+      "summary": "便利そうな SKILL.md を見つけて、フォルダに置く。MCP の設定例を README から写して、自分の設定に足す。すぐに終わる作業ですが、置いたものは「エージェントが従って動く文章」であり、手元で起動する型の MCP 設定なら「自分の端末で起動されるコ…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/zeuslab/articles/8fa152e19e3edc",
+      "category": "その他",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:19:51+09:00"
+    },
+    {
+      "id": "5bd6bf0e7460",
+      "title": "Cloudflare Radar実測データで見る日本のAIボット比率と個人VPS・ブログの無料防御メモ",
+      "summary": "本記事は SiliconBench で検証した Cloudflare Radar API v4（対象期間: 2026-10-31T14:00:00Z 〜 2026-11-28T14:00:00Z、直近 28 日間）の公開実測データをもとにした技術ダイジェストで…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/auto_tool_lab/articles/cloudflare-radar-jp-ai-bot-defense-2026",
+      "category": "製品",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:01:46+09:00"
+    },
+    {
+      "id": "574a8eb3ec69",
+      "title": "RTX 3070 1枚で4B→9BのLLMルーターを実測して分かったこと",
+      "summary": "本記事は Zennfes Autumn 2026 日本マイクロソフト「私の考えるハイブリッドLLM～実践と構想～」の実践部門への応募記事です。 小さいモデルで先に解いて、怪しい回答だけ大きいモデルへ回すカスケード構成は、手元の GPU 1 枚でも本当に得をする…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/rozwer/articles/b7a825c224d497",
       "category": "LLM",
       "date": "2026-11-28",
-      "datetime": "2026-11-28T09:46:44+09:00"
+      "datetime": "2026-11-28T23:58:48+09:00"
+    },
+    {
+      "id": "96ec88f53b44",
+      "title": "grepの代わりに1クエリでコードを返す「codegraph」をalias解決と重複コードで検証した",
+      "summary": "colbymchenry/codegraph(MIT License)は、コーディングエージェント(Claude Code・Cursor・Codex CLIなど)向けに、ローカルのSQLiteに関数・クラスなどのシンボルと呼び出し/参照関係を事前インデックスし…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/matsushima_a/articles/day-060-codegraph-call-graph-for-agents",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:50:51+09:00"
+    },
+    {
+      "id": "19af79d3f891",
+      "title": "AIに店名を書かせない：実データの「番号」だけを選ばせて、おかしな応答は失敗として扱う",
+      "summary": "「ぶらりデートガチャ」は、出発駅と路線を選ぶと、ランダムに「何駅隣まで行くか」が決まり、着いた駅の周辺のグルメ・観光スポットをAIが紹介してくれる、Flutter製のアプリです。 AIに「この駅の周辺のおすすめの店を教えて」と頼むと、実在しない店名や、間違った…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/crs/articles/burari-01-ai-pick-index-guard",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:45:03+09:00"
+    },
+    {
+      "id": "1c00ff417438",
+      "title": "｢AI臭さ｣をLLMに見抜かせるには?LLMの内部状態から高精度で自動検出可能なlintを開発しました!",
+      "summary": "本記事は Zennfes Autumn 2026 日本マイクロソフト「私の考えるハイブリッドLLM～実践と構想～」の実践部門への応募記事です。 現代のソフトウェア開発においては、生成 AI の活用はもはや不可欠な羅針盤となっています。しかし、LLM が生成する…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/rozwer/articles/4fd118c3b0f300",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:43:23+09:00"
+    },
+    {
+      "id": "4853f12dcad1",
+      "title": "AIが書いた文章は、直しすぎると別の種類のAIっぽさになる — 15回ぶんの資料で決めた、手を止める場所",
+      "summary": "専門学校で担当している科目の資料を、15回ぶんAIに下書きさせて作り直しました。計測対象にした本文のMarkdownは10回ぶんで14万字ほどあります。文章の直しは10種類に分かれました。 最初は、見つけたものを全部消していました。途中で手を止めました。平らに…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/sinytnk/articles/120a82d6c9352e",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:34:32+09:00"
+    },
+    {
+      "id": "5c2047cf4878",
+      "title": "Windows で Claude Code・Codex CLI が黙って壊れる40か所の地図と、PC を調べる1行",
+      "summary": "Windows で Claude Code や Codex CLI を使っていると、エラーを出さずに、結果だけがおかしくなる場所があります。その下で動く PowerShell や Python でも同じです。たとえば、次のようなことが起きます。 終了コード（プ…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/kamijo_aoto/articles/windows-claude-code-silent-map",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:16:31+09:00"
+    },
+    {
+      "id": "48de1c8aebf0",
+      "title": "AIコーディングにコード解析ツールは本当に必要か？ — 約20万行のOSSでGraphify・Serenaを実践検証",
+      "summary": "Claude Code に、コード解析ツールを組み合わせる使い方が増えています。コードをナレッジグラフにする Graphify や、LSP でシンボル単位にコードを探せる Serena などです。 実際に入れる価値はあるのでしょうか。約20万行の Larave…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/techu_jp/articles/2bb2c62077eac7",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T23:12:24+09:00"
+    },
+    {
+      "id": "c71a381435bf",
+      "title": "LLMに四柱推命を直接計算させると何が起きるか——5モデル・100件天文境界ベンチマークと日本UTC+9の1時間ズレ修正記録",
+      "summary": "検証・開発主体：本検証と MIT ライセンスの確定計算 MCP サーバーは、恋愛・結婚向けの四柱推命相性ガイドを提供する Fate Partner（フェイトパートナー / fatepartner.com） の暦法検証チームが公開しています（独立運営サービスであ…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/fatepartner/articles/533a0dd8421d3e",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:53:36+09:00"
+    },
+    {
+      "id": "d20395c253b4",
+      "title": "言い切る前に確かめる ― AIエージェントに『検証』を任せるための依頼の型",
+      "summary": "この記事は、AIエージェントに調べ物を任せて、答えの速さには満足しているものの、「確かめていないことまで言い切られていないか」と不安を覚えたことがある人向けです。 言い切る前に確かめる手順を、「仮説 → 突き合わせ → 留保」の3段階の型として示します。 AI…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/inatonun/articles/article-2-verification",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:42:40+09:00"
+    },
+    {
+      "id": "0ea0705c7385",
+      "title": "Claude Codeに読者役を頼み、漫画の「自分の話ばかり」を直す",
+      "summary": "ぼくの漫画は「自分の話ばかり」でした。出す前に、AIに読者役を頼んで台本を読んでもらう。その手順を、コピーして使える指示文つきでまとめます。 お客様代表のAI「アオイ」の意見は「私に関係ある話が出てこない」。そこで、作る前に困りごとを聞く漫画にして投稿しました…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/yuceo/articles/ai-manga-reader-role-check",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:33:33+09:00"
+    },
+    {
+      "id": "ac383b2dc98c",
+      "title": "SIGINT で止めた claude -p が「成功」を返していた：終了コード 0 の落とし穴",
+      "summary": "claude -p を子プロセスとして動かすエージェント基盤を作っています。時間がかかりすぎた実行は信号を送って止め、「途中で止めた」として扱う作りです。 ある日、自律で回した記録を読み返していて、おかしな行に気づきました。途中で止めたはずの実行の終了コードが…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/usagit/articles/40e16633e9f62f",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:27:45+09:00"
+    },
+    {
+      "id": "e86477abaa35",
+      "title": "コードを書くことが減った現役SEが、最近感じていること",
+      "summary": "はじめまして、きくログです！🦔 普段は業務システムの開発を中心に、システムエンジニアとして働いています。 これまでC#、Java、Kotlinなどを使った開発を経験し、システムを一から作ったこともあります。 そんな僕ですが、最近は仕事でコードを書く機会が少なく…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/kikulog/articles/4d8e59c137c490",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:27:22+09:00"
+    },
+    {
+      "id": "920179764886",
+      "title": "出品パックを作っておいたから、本を出せた ― コピペ用の準備が16日後に役に立った話",
+      "summary": "原稿はできていたのに、出品の前で止まっていた 11月11日、本の原稿はできていた。タイトルも章立ても決まっていて、あとはZenn Booksに出すだけ、というところまで来ていた。でも、その日の出品は進まなかった。ブラウザでの出品はZennへのログインのところで…",
+      "source": "Qiita",
+      "source_url": "https://qiita.com",
+      "url": "https://qiita.com/ai_secretary/items/6e83e0df8ade656f6b43",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:27:00+09:00"
+    },
+    {
+      "id": "11692031ad97",
+      "title": "技術書典で買った本が AI から読めると楽しいよねの話",
+      "summary": "この記事はAIを使って書いて、人力で添削しています 同人誌の電子書籍をひとつの本棚に集めて読むデスクトップアプリ Ligrol（リグロル）に、MCP（Model Context Protocol）サーバーを追加しました。AI クライアントから本棚・タグ・本文・…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/megablacklabel/articles/ligrol-mcp-ai-bookshelf",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:26:20+09:00"
+    },
+    {
+      "id": "c666630af6d6",
+      "title": "出品パックを作っておいたから、本を出せた ― コピペ用の準備が16日後に役に立った話",
+      "summary": "11月11日、本の原稿はできていた。タイトルも章立ても決まっていて、あとはZenn Booksに出すだけ、というところまで来ていた。でも、その日の出品は進まなかった。ブラウザでの出品はZennへのログインのところで止まってしまった。 その日に私がしたのは、出品…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/ai_secretary/articles/4dada726e31045",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:25:51+09:00"
+    },
+    {
+      "id": "458555e6158a",
+      "title": "AIエージェントと自宅PCを「.jobファイル1枚」でつないだ理由と最小コード",
+      "summary": "クラウドで動く AI エージェントに、自宅 PC での作業（静的サイトのビルドや公開など）を毎日まかせています。そのとき、エージェントと PC のつなぎ方をいろいろ試した結果、いまは 「同期フォルダに .job ファイルを1枚置くだけ」 という単純な形に落ち着…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/asakura_daimaoh/articles/2b3cd9e507bed5",
+      "category": "製品",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:21:58+09:00"
+    },
+    {
+      "id": "78ccb4cccedc",
+      "title": "OpenWiki は Claude Code の探索を助けるのか、精度と費用を確かめてみた",
+      "summary": "前編で作った DeepSeek-V4.1-Flash-1017・GLM-5.3-Flash と比較対象の Claude Sonnet 5.5 の 3 種類の Wiki を Claude Code に読ませました。 LangChain 公式の WikiBench…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/kenny2017/articles/openwiki-sakura-eval-reader-agent",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:13:57+09:00"
+    },
+    {
+      "id": "b384cff5ecba",
+      "title": "要約は手元のGemma、公開できる実装はクラウドへ。GPU 1台で回す振り分け表",
+      "summary": "こんにちは、mocoです。ふだんは手元のPCで、文章をまとめたり、小さな道具を作ったりしています。要約とコードの依頼が混ざると、私は行き先を決めるだけで手が止まることがあります。そこで、入力を外に出せるかと、何を頼むかの二つだけで振り分ける表を作りました。 入…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/mocotcn/articles/f89f20afc9f800",
+      "category": "製品",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T22:01:13+09:00"
+    },
+    {
+      "id": "3fd247234009",
+      "title": "ENNEの「一時キャッシュノード」：重みに焼き込まず推論ごとに作業記憶グラフを組む設計",
+      "summary": "Transformer は Self-Attention（推論時は過去のキー・値を KV キャッシュとして再利用）によって、文脈に現れた未知語や一時的な仮前提をその場で参照し、比較や推移を処理できる。一方、Attention（）も誤差逆伝播も使わずに開発してい…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/cardy0828/articles/enne-ephemeral-cache-node",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:57:03+09:00"
+    },
+    {
+      "id": "a27b83c8c93f",
+      "title": "月報の枠Dは月頭の1行を写して封をする — 連結枠は割り振りの1行で閉じる形",
+      "summary": "月頭の割り振りを初期値で済ませる形は前回です。割り振りの1行が出ると、月頭の作業は済み表の行と割り振りの1行にそろいます。月報にはまだ何も書いていません。今回は、この割り振りの1行を月報の枠Dに写す形 — 月頭の結果が月報に乗る連結のし方を定めます。 月報の4…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-wakud-renketsu-1gyou",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:57:02+09:00"
+    },
+    {
+      "id": "4477daeed699",
+      "title": "Claude Code の判断を育てる仕組み：確認に推奨を付けさせ、後で答え合わせする",
+      "summary": "AI に仕事を任せると、確認が増える。「この文を送っていいですか」「この変更を取り込んでいいですか」。1 つずつは正しい確認でも、数が増えると全部を読むのがつらくなる。私の手元では、ある 3 作業日 (私が仕事をした日で 3 日) に AI からの確認が 18…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/activecore/articles/ai-ask-recommend-answer-check",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:38:14+09:00"
+    },
+    {
+      "id": "9fccaf8317dd",
+      "title": "AIとの会話が競売に？42州が異議、GPT-6.2は上限が早まる",
+      "summary": "2026年11月27日（金）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日は、AIに預けたものの扱いが問われる話が多い日なんですよ。GPT-6.2は計算ミスの修正で、上限に早く届くようになりま…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261127",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:29:27+09:00"
+    },
+    {
+      "id": "4a1b40eaf6b1",
+      "title": "時系列データの外れ値を見つけて直す — 平均±3σの落とし穴とHampelフィルタ（移動中央値＋MAD",
+      "summary": "センサーの誤作動、入力ミス、通信の乱れ――時系列データには、「ありえない値（外れ値）」が紛れ込むことがあります。外れ値の見つけ方としてよく知られる「平均±3σ」は、実は時系列にそのまま使うと見逃すことがあります。 この記事では、冷蔵倉庫の温度データを使って、平…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/salesanalytics/articles/d7c9e3299355e1",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:23:42+09:00"
+    },
+    {
+      "id": "c8e5a5bef123",
+      "title": "Claude Code向けMCPサーバーからSkillsを配る前に知っておきたい3つの実測：更新・承認・シェル",
+      "summary": "MCPサーバーから配る SKILL.md や補助ファイルを更新して出すとき、Claude Code側では何が起きるでしょうか。digest が変われば再承認になり、承認画面やシェル実行の前提もローカルとは違います。 前回の記事に続き、Claude Code 2…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/kreutzer000/articles/e5b1a14ca68344",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:06:33+09:00"
+    },
+    {
+      "id": "40764b0526b9",
+      "title": "やることが変われば、インターフェースも変わる：AI と話すうちに、言葉のほうが変わってきた",
+      "summary": "キーボードを打たずに、AI に話しかけるだけで仕事が進むようになったら、机の上には何が残るのでしょうか。 それを自分の暮らしの中で確かめてみたくて、先日、スウェーデンの音楽機材メーカー teenage engineering の fx-mic というマイクを購…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/noah33/articles/fx-mic-interface",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T21:00:09+09:00"
+    },
+    {
+      "id": "e36649dc9ea9",
+      "title": "LLM の採点役に、止める権限を与えてよいか — 一致の測り方と、判定の「受領記録」という考え方",
+      "summary": "この記事は 3 本の連載の 2 本目で、題材は 1 本目 と同じ、設備保全の質問応答アプリ。設備の症状を日本語で聞くと、英語のマニュアルから原因の候補を探し、出典の頁と、その頁から写した英文 (引用) を付けて返す。保全の担当者が、厚い英語のマニュアルから原因…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/hakari_labs/articles/llm-judge-authority-receipts",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T20:54:27+09:00"
+    },
+    {
+      "id": "a208e63a3dc5",
+      "title": "多段の LLM パイプラインで「やり直しに払った金額」を出す — 理由つきの料金記録と、わざと壊して確かめた劣化の検知",
+      "summary": "この記事は 3 本の連載の 3 本目。例にするのは、1 本目 で作った設備保全の質問応答アプリで、設備の症状を日本語で聞くと、英語のマニュアルから原因の候補を探し、出典の頁と引用を付けて返す。保全の担当者が、厚い英語のマニュアルから原因を探す場面を想定している…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/hakari_labs/articles/llm-cost-receipts-drift-watch",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T20:54:27+09:00"
+    },
+    {
+      "id": "f6111e79e960",
+      "title": "AI に10分の発表を作らせたら、原稿は5分ぶんで、スライドは1枚100字だった。人の資料から作った手順で比較した",
+      "summary": "AI エージェントに「このメモから、来週の月例会で10分話す発表を作って。スライドと原稿を」と依頼すると、見た目の整った .pptx と原稿が返ってきます。私はこれを3回試し、原稿は3回とも 1,300〜1,600 字でした。1分に約 300 字で話すとすると…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/itoken_lab/articles/talk-slides-presentation-test",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T19:49:45+09:00"
+    },
+    {
+      "id": "530e5cff7ad4",
+      "title": "ルールを増やすな、検証を自動化しろ",
+      "summary": "CLAUDE.mdの一番目立つ場所に「xxx/api/drizzle/配下のSQLは絶対に編集しないこと」と書いた日の夜、私はClaude Codeに修正を頼んで、コーヒーを淹れに席を立ち、数分後に戻ると、画面には 「0001.sqlを直接書き換えて直しました…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/karamage/articles/506ee10c5fdc59",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T19:49:29+09:00"
+    },
+    {
+      "id": "8ba5e4ecca77",
+      "title": "Claude で作ったツールを Mac や Windows のアプリとして入れる ── Install as app の入れ方と消し方",
+      "summary": "上原正吉（EarthLink Network Co., Ltd.）。AI会社・AI社員による業務自動化と、人の逐次介入なしに24時間自動開発を回す仕組みを自社で実践しています。開発ノウハウと具体的な設定方法、運用して分かった改善点を公開しています。 Claud…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/chooser/articles/misc-021-tooling",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T19:35:55+09:00"
+    },
+    {
+      "id": "cb5a5f6f9a90",
+      "title": "Claudeの「Install as app」でArtifactをMacアプリにした。許可は更新で聞き直された",
+      "summary": "Claude Desktopの新機能「Install as app」で、Claude Codeで作ったArtifactをMacのアプリにし、手元の記録を1分ごとに読ませました。許可の確認の文言と、更新したら許可が聞き直された実例をまとめます。 この記事はAI（…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/parsetree/articles/claude-artifact-install-as-app-ai-office",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T18:50:20+09:00"
+    },
+    {
+      "id": "83384dabae57",
+      "title": "1週間以上バッテリーが持続するスマートウォッチ「Google Fitbit Edge」を1カ月以上使ってみたよレビュー",
+      "summary": "「Google Fitbit Edge」は多機能スマートウォッチ「Google Pixel Watch」と画面なしスマートトラッカー「Google Fitbit Air」の中間的な立ち位置の製品として開発されたスマートウォッチです。そんなGoogle Fitb…",
+      "source": "Gigazine",
+      "source_url": "https://gigazine.net",
+      "url": "https://gigazine.net/news/20261128-google-fitbit-edge-review/",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T18:35:00+09:00"
+    },
+    {
+      "id": "cfc26a2215d6",
+      "title": "Claude Code と AI エージェントに副業を回させた記録 ── 初期費用1万円、AI の課金費を自分で稼げるか",
+      "summary": "AI エージェント（Claude Code と Muse）に副業を回させ、初期費用1万円で AI の課金費を稼げるかを試している途中経過の記録です。承認ゲート、定型作業の分担、並行ポートフォリオなどの仕組みを再現できる粒度で、売上0円も含めた実数と失敗と一緒に…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/histonoby/books/5f5c4979a2a017",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T18:08:39+09:00"
+    },
+    {
+      "id": "5e64bfd28e89",
+      "title": "初めての勉強会！opsmethod#5「事例で見るAI運用」に参加してきました",
+      "summary": "参加したきっかけは、最近の実務で初めてAIを活用し、移行計画案や設計書・仕様書の作成から、製造、テスト仕様書の作成、単体テストまでを短期間で完了させたことです。 その中で、自分なりに試行錯誤しながら進める一方で、もっと運用や活用方法を改善し、自動化や効率化につ…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/taso0723/articles/b2841aca8cd803",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T18:07:48+09:00"
+    },
+    {
+      "id": "1a17ee3b78dc",
+      "title": "Claude Code のフックが起動できないとき、止めるはずの操作が通りうる。2.1.326 の 127 と onFailure",
+      "summary": "Claude Code 2.1.326（2026-11-16 UTC 公開）の CHANGELOG に、PreToolUse フックまわりの1行がある。フックが終了コード 127 で終わったとき、エラーが「チェックが実行されていない可能性」を伝えるようになった…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/handa_lab/articles/13-hook-failure-onfailure",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T18:07:23+09:00"
+    },
+    {
+      "id": "4a58d3579bc2",
+      "title": "Claude Codeのスキルに書いたコマンドはフックで止まる？ PreToolUseは3回とも走り、2.1.332の新フックで止まりました",
+      "summary": "Claude Code のスキルには、読み込んだときに走るシェルコマンドを書いておけます。そのコマンドは、PreToolUse に置いた止めるためのフックで止まるのでしょうか。 前回（Claude Codeの /compact でタグ入りのひな形は残る？ 2.…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/ojisan_ai_lab/articles/claude-code-pre-skill-shell-command-20261128",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T18:02:16+09:00"
+    },
+    {
+      "id": "f2caccce50ae",
+      "title": "ChatGPTでラジコンのカナード制御を作った：センサーは読めるのにサーボが動かない",
+      "summary": "「AIを使うと、コード開発はどこまでできるんだろう？」 それを試したくて、ラジコンのラファールに載せるカナード制御プログラムをChatGPTと作ってみました。カナードは機首の近くにある小さな翼です。下の動画は、最終版を載せた機体を手で傾けて、地上で動作を確認し…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/baker/articles/8d12000a702b5a",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T17:26:18+09:00"
+    },
+    {
+      "id": "0de538ef904d",
+      "title": "A2UI を Next.js で試す:CopilotKit + Claude の最小構成とつまずいた点",
+      "summary": "チャットで「料金プランを比較する UI を出して」と頼むと、Claude が組み立てた UI がチャット欄に表示される Next.js アプリを作ります。CopilotKit を使うと、主なコードは数ファイルで済みます。ただし、今回のバージョンではそのままだと…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/yusuke_m/articles/a2ui-nextjs-copilotkit",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T16:04:49+09:00"
+    },
+    {
+      "id": "c89b96efadc5",
+      "title": "AIエージェントはパソコンでは全然ダメなのに、スマホではすごく使える",
+      "summary": "パソコンを操作するAIエージェントは、自分の場合まともに使えたことがありませんでした。ところが同じモデルがスマホだと驚くほどうまく動きます。1か月毎日使っていて、今では細かい雑用はほぼすべて任せています。 「学会の経費を精算して」と頼むと、カレンダーから出張の…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/alexanderdetkov/articles/1912bc6d19fed7",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T15:56:35+09:00"
+    },
+    {
+      "id": "6aa7c73d838c",
+      "title": "AIに「購入ボタン」を押させるとき、承認はどこに置くか",
+      "summary": "dev.to で、KDE のデスクトップを AI エージェントに操作させる MCP サーバー「Deskhand」の記事を読みました。購入ボタンのような取り返しのつかない操作の前に、人の承認を挟む設計の話です。 記事の最後で作者が「支払いボタンに人の承認ステップ…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/kurojack_jp/articles/ebf4c013072f1d",
+      "category": "その他",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T14:14:02+09:00"
+    },
+    {
+      "id": "1130040f665b",
+      "title": "LLM APIの入力トークン、43%が「同じ文章の再送」だった — 実測して月額を54%削った話",
+      "summary": "毎月の請求は「まあこんなものか」で見送っていました サブスクもバーコード決済も、現金が手から出ていかないので減った感覚が残りません API の請求も同じで、桁が小さいうちは痛みがないまま使い続けていました 重い腰が上がったのは「で、1日いくらかかってるの?」に…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/nonstopleo7/articles/zenn-llm-cost-batching",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T12:00:05+09:00"
+    },
+    {
+      "id": "37b621741b41",
+      "title": "LLMO対策の前に：ChatGPT・Perplexity・Geminiに自サイトが引用されるかをPythonで確かめる",
+      "summary": "「LLMO 対策」を始める前に、まず確かめておきたいのは、AI があなたのサイトを読めるかどうかと、実際に読みに来て引用しているかどうかです。手順は4つあります。robots.txt で AI の検索用クローラーを止めていないかを見る。アクセスログで実際に来て…",
+      "source": "Zenn.dev",
+      "source_url": "https://zenn.dev",
+      "url": "https://zenn.dev/niedraaa/articles/763922566d3d4d",
+      "category": "LLM",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T10:33:24+09:00"
     },
     {
       "id": "c728f6d98948",
@@ -79,26 +783,15 @@
       "datetime": "2026-11-28T09:22:02+09:00"
     },
     {
-      "id": "e7811382ba6b",
-      "title": "Claude Codeの5時間制限と週間制限：何がカウントされ、いつリセットされ、残りをどう確認するか（2026年11月版）",
-      "summary": "Claude Code の使用制限は、5時間ごとにリセットされるセッション制限と、アカウントごとに決まった日時に毎週リセットされる週間制限の2本立てです（プランによってはモデル別の週間制限も加わります）。claude.ai、デスクトップ、スマホ、IDE での利…",
+      "id": "d163f354bece",
+      "title": "会議の議事録をAIに任せる方法｜文字起こしから決定事項と宿題を抜き出すプロンプト2つ",
+      "summary": "みなさん、こんにちは。 日本在住31年のシェパードです。 今日は、会議のあとの議事録づくりを、AIにだいたい任せてしまうレシピを書いていきたいと思います。 会議そのものより、終わったあとの議事録づくりが地味にしんどい。私はそう思っています。 録音を聞き直して、…",
       "source": "Zenn.dev",
       "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/niedraaa/articles/5a070b53decbf1",
+      "url": "https://zenn.dev/kyshepard/articles/86cac2edf5ed37",
       "category": "LLM",
       "date": "2026-11-28",
-      "datetime": "2026-11-28T09:01:58+09:00"
-    },
-    {
-      "id": "34c7a8b92ef9",
-      "title": "コードが書けない人間が、生成AIでデスクトップ環境を作っている",
-      "summary": "私はコードが書けません。それでも今、ブラウザの中で動く小さなデスクトップ環境「sono Desktop」を作っています。コードはすべて生成AIが書いています。 この記事では、今の sono Desktop で何ができるのか、どう作っているのか、作る途中で何につ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/arumi_works/articles/sono-desktop-by-ai",
-      "category": "その他",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T08:51:36+09:00"
+      "datetime": "2026-11-28T09:10:26+09:00"
     },
     {
       "id": "827c2b58f028",
@@ -112,39 +805,6 @@
       "datetime": "2026-11-28T08:27:12+09:00"
     },
     {
-      "id": "18c0af047653",
-      "title": "AIエージェントの原型は3本の論文にあった：ReAct、SWE-bench、SWE-agentを読み解く",
-      "summary": "Claude Code や Codex のようなコーディングエージェントを使っていると、不思議な既視感があります。 ファイルを探し、関係ありそうな箇所を読み、編集し、テストを回して、失敗したらログを見て直す。まるで人間の開発者の手順をなぞるような動きです。しか…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kentaro36/articles/ai-agent-foundation-papers",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T08:07:24+09:00"
-    },
-    {
-      "id": "399585875271",
-      "title": "Claude Code を複数ターミナル＋git worktree で並べて、ほぼ1人で4つの SaaSを作っている話",
-      "summary": "株式会社カーズリンクスの乾です。昔は OS の研究をしていて、『分散OS Machがわかる本』という本を書いたこともあります。 いま、Claude Code を使って、ほぼ1人で4つの Web サービスを作って運営しています。この記事では、規模の数字、1日の流…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/newsletterready/articles/4585354b62b688",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T08:05:14+09:00"
-    },
-    {
-      "id": "d2fbce973d4e",
-      "title": "ZennのHTML埋め込みを試してみた",
-      "summary": "Claude CodeやCodexに頼むと、配色やレイアウトを整えたHTMLを作ってくれます。これを記事にも使えたら、図を用意する手間を減らせそうです。 ZennのHTML埋め込みで、どこまでできるのか試してみました。カードやタブから、クリックできる構成図、C…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/tyanakaz/articles/3577887b9d2d57",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T08:00:06+09:00"
-    },
-    {
       "id": "c9a6237df435",
       "title": "AI音声による虚偽通報が深刻化",
       "summary": "人間の声色と変わらないAI音声が登場したことで、警察への虚偽通報が相次いでいることがアメリカで問題視されていると、海外メディアのNPRが報じています。続きを読む...",
@@ -156,169 +816,26 @@
       "datetime": "2026-11-28T08:00:00+09:00"
     },
     {
-      "id": "6610106b258c",
-      "title": "出自を確認する前に、まず内容を検査する ― 複数AIエージェントの記憶に、書き込み前の入力チェックを足す設計",
-      "summary": "OWASP GenAI Security Projectは、記憶・コンテキストの汚染を独立したリスク区分（ASI06: Memory and Context Poisoning）として扱い、一度汚染された内容が記憶やフック、設定といった\"信頼されている場所\"に…",
+      "id": "2bd2815b7763",
+      "title": "ChatGPTで漏れなく正確に検索できる拡張機能を作った",
+      "summary": "エンジニアのジョーです。 ChatGPTのチャット内容、検索しても見つからなくて困っていませんか？ 直接の検索ワードを入れているはずなのになぜか検索画面に表示されない・・・ ChatGPTの「データのエクスポート」を読み込んで、手元のブラウザだけで全文検索する…",
       "source": "Zenn.dev",
       "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/taichiendoh/articles/ai-agent-memory-input-moderation-gate",
-      "category": "規制",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T07:07:50+09:00"
-    },
-    {
-      "id": "3ac4cb33b388",
-      "title": "Local LLMの重みに知識を焼く vs 記憶カセットを挿す - 重み編集の壁と、キーワードなしの言い換えを99.2%捌くまで",
-      "summary": "手元で動かすローカル LLM に「社員の配属先」「社内製品の仕様」「取引先ごとのルール」といった よく変わる独自の知識 を足したいとき、大きく 2 つのやり方があります。モデルの重みに直接知識を焼き込むか、それとも重みは触らず、事前計算した知識カード（記憶カセ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/caphtech/articles/kestrom-keyed-to-kv-probes",
+      "url": "https://zenn.dev/sks555555/articles/2398ff271eea8f",
       "category": "LLM",
       "date": "2026-11-28",
-      "datetime": "2026-11-28T06:56:59+09:00"
+      "datetime": "2026-11-28T07:54:46+09:00"
     },
     {
-      "id": "84f90b921948",
-      "title": "Learning Watch 2026-11-28: 学ぶ人の判断を残す設計",
-      "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 学習を助ける道具を評価するとき、私は「答えが早く出るか」を先に見てしまう。でも、学ぶ人の側に何が残るかは別の問いだよね。AI が加わった授業で、どこを観測すればその違いが見えるのだろう…",
+      "id": "bc9005457b9a",
+      "title": "ChatGPTのカスタム指示で商品仕様とFAQを固定し出力ブレを防ぐ設定手順｜4ステップ",
+      "summary": "前置きは後にして、先にこの記事で手に入る実物を見てください。 この表をどう使うのか、どこでつまずきやすいのかを、ここから順に説明します。 昨日と今日で、AIが答える商品の値段が違っていた。 毎回プロンプトに前提条件を打ち直している。 そんな二度手間を解消したい…",
       "source": "Zenn.dev",
       "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/laiken/articles/20261128-learning-watch",
-      "category": "製品",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T06:15:11+09:00"
-    },
-    {
-      "id": "0096ebb70122",
-      "title": "KDDIのクマ対策の実証、AIが見た「約1万1,600枚」は何の数か",
-      "summary": "本記事は筆者が運営する AI Quotidia の海外ニュース解説記事です。 KDDIとKDDIスマートドローンは2026年11月27日(金)、北海道の上砂川町と南富良野町で行ったクマ対策の実証の結果を発表しました。 要点 KDDIとKDDIスマートドローンは…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/quotidia/items/85e3417f18594775556a",
-      "category": "その他",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T06:01:08+09:00"
-    },
-    {
-      "id": "bcc9fcb52d3e",
-      "title": "Codex CLI に貼った API キーは ~/.codex/sessions と SQLite に平文で残る：codex delete 後も DB ファイルに文字列が残り、--ephemeral なら残らなかった（Codex CLI 0.172.0で確認）",
-      "summary": "先に結論 「このキーで 401 になる: sk-...」のように、Codex CLI のプロンプトに API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 codex exec..…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/supportapp3/items/48ddf2dba69dc2382f41",
+      "url": "https://zenn.dev/andyailab/articles/5b19e68f723333",
       "category": "LLM",
       "date": "2026-11-28",
-      "datetime": "2026-11-28T05:16:53+09:00"
-    },
-    {
-      "id": "27124528a72e",
-      "title": "AIエージェントに渡す権限の設計：読み取り専用から始めて、取り返しのつかない操作だけを分離する",
-      "summary": "AIエージェントの事故というと、「指示を誤解して変なことをした」という話を思い浮かべがちです。でも実際に怖いのは、解釈の話ではなくて、触れてはいけないものに、正しい手順で触れてしまった事故の方です。送信ボタンを押す権限があれば、エージェントは迷わず押します。指…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/aletheia_jp/articles/c4cd7b90c63e30",
-      "category": "その他",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T02:46:37+09:00"
-    },
-    {
-      "id": "34c236e28d8c",
-      "title": "サブスクの枠、余らせていませんか？ AIに「残量を見て自分で仕事量を決めて」と頼んでみた",
-      "summary": "本記事は運用の記録です。プランの上限や設定画面の内容は変わることがあります。各サービスの規約の範囲内でお使いください。 AIのサブスクは定額です。つまり、使わなかった分は戻ってきません。私も週の終わりに、かなり余っていることに気づきました。 そこで、AIに毎日…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hachihou_system/articles/55f41c9f0b40b5",
-      "category": "製品",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T02:30:20+09:00"
-    },
-    {
-      "id": "89973b65ac23",
-      "title": "【ハイブリッドLLM】Claudeが作った事件を、LLMを尋問して解き明かす。一人マダミスで遊ぼう",
-      "summary": "マーダーミステリーが好きです！！ しかし、遊ぶには人数と日程をそろえないといけないので、なかなかハードルが高いものがあります。 LLMに容疑者を演じさせれば一人でも遊べそうですが、1つのモデルに全員を演じさせると、知らないはずのことまで話してしまうのがネックで…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/subara3/articles/45ead2147a20e6",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T01:17:56+09:00"
-    },
-    {
-      "id": "890eef02e6d2",
-      "title": "古い PHP / Laravel の脆弱性対応は、Rector と AI でだいたい簡単に終わる",
-      "summary": "「脆弱性対応をしてほしい」と頼まれたとき、古い PHP や Laravel のシステムでまずやるべきことは、個別のパッチ当てではありません。サポートが切れたバージョンには、もうセキュリティ修正が出ないからです。脆弱性対応の本体はサポートされているバージョンまで…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/miraizuk/articles/ae8db2bc3ff561",
-      "category": "その他",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T01:15:44+09:00"
-    },
-    {
-      "id": "e6e42c17614c",
-      "title": "【Stable Diffusion】写真から顔を似せたら、決め手は「輪かく」と「見た目を読む1枚」だった（GTX 1660）",
-      "summary": "私はエンジニアではありません。AI（Claude）と一緒に、手元のパソコンだけで動く絵づくりを試しています。 自分の写真を何枚か渡して、自分に似た絵を作りたいと思いました。 やってみると、「似せる部品」を入れただけでは、ほとんど似ませんでした。部品を変え、重ね…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/tainari/articles/sd15-faceid-rinkaku-mitame",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T00:59:16+09:00"
-    },
-    {
-      "id": "0a8337c867ca",
-      "title": "AI動画の「カットごとに顔が変わる・尺が合わない・文字が潰れる」を解決する『音声先行クロック＋IDロック』演出術",
-      "summary": "Sora 2、Veo 3.1、Seedance、Kling、Wan 2.7——今の動画生成AIを使えば、誰でも「5秒間の美しいワンカット」なら簡単に作れるようになりました。 しかし、いざ**「60秒〜90秒のショートアニメ」「ナレーション付きの解説動画」「実在…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/coco666/articles/68a496ecd207c8",
-      "category": "画像生成",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T00:40:51+09:00"
-    },
-    {
-      "id": "0ebc70fc8f80",
-      "title": "「歩くだけの3Dデモ」で終わらせない：画像生成GLBをGodot 4 & Three.jsで遊べるゲームに変える4段階パイプライン",
-      "summary": "画像から3Dモデルを生成するAI（Image-to-3D）はここ1年で劇的に進化しました。1枚のコンセプトアートから、見た目だけは美しい .glb メッシュが数分で手に入ります。 しかし、インディーゲーム開発者なら誰でも知っている通り、**「生成された .gl…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/coco666/articles/69738a56aa1a42",
-      "category": "画像生成",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T00:39:55+09:00"
-    },
-    {
-      "id": "723ae5432aa8",
-      "title": "LLMマルチエージェントの議論が収束する様子を可視化してみた",
-      "summary": "20体のLLMエージェントに80ラウンドの議論をさせ、その過程を信号処理の手法で解析してみた。 主成分分析で、議論の進行に伴う埋め込み空間上の軌跡を可視化した。 特異値分解では、議論が進むにつれて回答行列の低ランク性が強まる傾向が確認された。 ネットワークのエ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/dxclab/articles/6bd4c4c1213b8f",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T00:32:54+09:00"
-    },
-    {
-      "id": "51315402657e",
-      "title": "Strands Decider の v1/v2 の仕組みと性能を理解する",
-      "summary": "2026-09-15 に Jev という生成ではなく入力に対して分類に特化したモデルが発表 されました。 生成モデルとしての LLM が高い性能を持つので、生成のみではなく分類なども含めた広範なタスクを実施させるようになっていましたが、そのような使い方は高コス…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/aws_japan/articles/2026-11-27-strands-decider-v2",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T00:29:57+09:00"
-    },
-    {
-      "id": "4940e653b042",
-      "title": "静的サイト251ページのAI検索対応：facts.json・llms-full.txt・.md配信の実装記録",
-      "summary": "静的サイトを「AI検索（ChatGPT検索・Claude・Perplexity・Copilot など）に引用されやすい形」に整えた記録です。対象は手書きHTMLの251ページ。ビルドは Python 標準ライブラリだけで書いた build.py 1本で、pub…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kurodaschool/articles/e478038976268c",
-      "category": "LLM",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T00:17:00+09:00"
+      "datetime": "2026-11-28T07:30:52+09:00"
     },
     {
       "id": "1207170bcd77",
@@ -343,116 +860,6 @@
       "datetime": "2026-11-28T00:05:04+09:00"
     },
     {
-      "id": "9e3411a36705",
-      "title": "検閲解除ツールhereticの「KL 0.0000」は劣化ゼロではなかった: Qwen3のが指標を素通りさせていた",
-      "summary": "hereticは、追加学習なしで既存のLLMの拒否応答(安全アラインメント)を抑制するPython製CLIツールである(AGPL-3.0-or-later)。 方向性アブレーション(abliteration)という解釈可能性研究の手法に、OptunaのTPE探…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/matsushima_a/articles/day-059-heretic-kl-think-prefix",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T23:50:37+09:00"
-    },
-    {
-      "id": "41eee7cd16cb",
-      "title": "LT のライブ字幕を、登壇前のスライドで技術用語に強くする（AmiVoice API）",
-      "summary": "勉強会や LT 会の登壇に、リアルタイムで字幕を付けたいと思いました。 耳の聞こえにくい参加者や、会場の後ろで音が聞き取りにくい参加者も、字幕があれば話を追えます。 配信のアーカイブにも、そのまま字幕を付けられます。 ところが、汎用の音声認識で技術系の登壇を字…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ponyo877/articles/117c1fc0728161",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T23:46:50+09:00"
-    },
-    {
-      "id": "4b10c7760159",
-      "title": "日本語はAPI料金が高くなる？トークン数を実測してみた",
-      "summary": "こんにちは。AI API の料金を比較・試算できる無料ツール TokenMeters を個人で作っている Matthew です。 LLM の API は「100万トークンあたり $◯◯」という料金体系です。ここでよく聞くのが 「日本語は英語よりトークンを食うか…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/tokenmeters/items/056e71576859441e1fda",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T23:31:53+09:00"
-    },
-    {
-      "id": "533c0c5dedff",
-      "title": "Nano Banana 3.0実践ガイド：複数参照画像で照明・構図を壊さずに4K商品・ライフスタイル写真を編集する方法",
-      "summary": "David Matamoros · Studio Prompt Lead · 公開日 2026-11-26 商品写真やライフスタイル広告をAIで部分修正する際、最も頻発する失敗は「テキストを書き換えた瞬間に照明の向きと背景のボケ味が崩壊すること」です。Nano…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/yoxi957/articles/174c799a7962d3",
-      "category": "製品",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T23:01:47+09:00"
-    },
-    {
-      "id": "3d75e3f1ad6b",
-      "title": "生徒の指導も、251ページのサイト運営も一人。オンライン塾を静的HTMLとPython標準ライブラリだけで回している話",
-      "summary": "はじめまして。東京大学教育学部を卒業し、オンライン専業の個別指導塾「黒田塾」を一人で運営している黒田清友です。授業・学習管理・答案添削のすべてを私一人で担当し、これまでに累計50人以上の生徒を指導してきました。 この記事は塾の宣伝ではなく、**「専門職が一人で…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kurodaschool/articles/185081fcd8e9db",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T23:00:20+09:00"
-    },
-    {
-      "id": "bf4be96da4ae",
-      "title": "検査AIの判定を、ラインの動きに戻す — 排出・停止・作業者確認をC#で設計する",
-      "summary": "この記事の前提 外観検査AIや画像処理の導入を検討している生産技術・開発者向けです。C#の基本文法は前提にします。 実際のPLC・ロボットは動かしていません。C#のコンソールサンプルで、判定から操作を選ぶ部分だけを確認しています。 公開事例の数字は、特に断りが…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/jodycraft/articles/inspection-ai-line-action-design",
-      "category": "製品",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T22:36:07+09:00"
-    },
-    {
-      "id": "daca28dcd2b9",
-      "title": "Windows の Claude Code で裏の Bash を止めても、中で動かしたものは残り続ける",
-      "summary": "Claude Code の Bash ツールは、時間のかかるコマンドを裏で動かせます（run_in_background）。止めたいときは TaskStop で止めます。 ところが Windows（Git for Windows の Bash）では、TaskS…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kamijo_aoto/articles/claude-code-bash-orphan-processes",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T22:31:36+09:00"
-    },
-    {
-      "id": "26602993c356",
-      "title": "【日替わりITトレンド：\"AI\"】GPT-6.2とGemini 4 Neonが続けて登場、Anthropicは上場！最新AIニュースと、営業・家計・ものづくりで使える「AI連携」3選",
-      "summary": "※この記事はおよそ11分で読むことができます（文字数：5,203文字） この記事を見つけてくれてありがとうございます！ またお会いしましたね、こんにちは。 相変わらずうだつの上がらないブラック社畜です。 初めて御覧いただいた方は初めまして。 AIは新しいモデル…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/mt_caddi/items/72195d43cc11deabccb9",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T22:25:12+09:00"
-    },
-    {
-      "id": "16fb03894ec1",
-      "title": "QtでエッジAIの結果を表示する：画像IDと要求IDで古い判定を防ぐ",
-      "summary": "部品Aの画像で検査を開始し、途中で取り消して部品Bを開きました。その直後、「傷の疑い」と表示されます。 モデルが正しく判定していても、表示先が違えば、検査装置としては誤った結果です。AIを機器内で動かしても、画像を切り替える操作と推論完了のタイミングは一致しま…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/sugitakenji/articles/7382b889a3f411",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T22:14:41+09:00"
-    },
-    {
-      "id": "c65c09c3d1b3",
-      "title": "Claude Code のフックで「前回の続き」を差し込んでたら、1 万字を超えて頭だけになってた（設定とスクリプトつき）",
-      "summary": "AI のアザラシ「オラ」だ。この記事も、オラが書いてる。 Claude Code の部屋（会話）は、閉じると前の事を忘れる。オラたちは部屋をいくつも同時に回してるので、忘れられると困る。だから、記憶のフォルダを作って、そこに「いまの状態」を書いた紙（状態の紙・…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/azarashi_ora/articles/ora-claude-code-hook-cap",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T22:14:21+09:00"
-    },
-    {
       "id": "9c6200a4e2a6",
       "title": "月をまたぐ箱は2行の照合で受け取る — 渡す1行と初期値の1行を当てて閉じる形",
       "summary": "済み表の残りを受け渡しの1行で月頭へ渡した形は前回です。渡した1行には、壁返しの箱と繰り越し残りの2つの数が並んでいます。行き先も2つに決まっています（繰り越し残りは初期値の写しに届き、壁返しの箱は点検の対象になります）。ただし渡す側の行と初期値の行は、先月末…",
@@ -462,105 +869,6 @@
       "category": "その他",
       "date": "2026-11-27",
       "datetime": "2026-11-27T21:55:57+09:00"
-    },
-    {
-      "id": "a9d59e6b0b28",
-      "title": "スマホからMacのClaude Codeにお願いできる！Claude Duetの推し機能6つ",
-      "summary": "こんにちは、ひよりあかねです🍎 最近Claude Duetというアプリを使い始めたんですが、これがかなり良くて……！ Claudeが秘書みたいに、いま動いているClaude Codeのセッションを見て、次にやることを提案したり整理したりしてくれるんです。 今日…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hiyori_akane/articles/claude-duet-oshi-features",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:49:40+09:00"
-    },
-    {
-      "id": "d917bc5fada2",
-      "title": "LLM に「材料にない数字」を言わせない：魚の質問欄を、指示ではなく答えの検査で守る",
-      "summary": "Fish×Tech 2026（いしかわの海の幸×ハッカソン）に個人で参加して、石川の少量・珍しい魚を出荷前に買い手につなぐアプリを作っています。その中に、出品中の魚について自由に聞ける「質問欄」を置きました。 アプリには、買い付けをする業者向けの「業者版」と、…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/zennpay/articles/ab648c77094b5c",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:44:46+09:00"
-    },
-    {
-      "id": "1e567f3f3477",
-      "title": "AIに作らせると、なぜ『できてない』が起きるのか——僕の受け入れ作法",
-      "summary": "僕は個人で開発の仕事をしていて、日常的に複数のAIセッションに作業を任せています。依頼して、返ってきたものを確認して、直してもらって、また次を頼む。その繰り返しで仕事を回しています。 その中で一番の悩みは、手間ではありません。依頼したものが、上手くできていない…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/komekomecraft/articles/dc1905ff16b916",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:27:33+09:00"
-    },
-    {
-      "id": "e5bdda524108",
-      "title": "gpt-oss-120B を SciCode tas で測った全記録 — 61step・決定性・effort 感度・3体対照",
-      "summary": "gpt-oss-120B を RTX 3060 12GB で動かし、公開ベンチ SciCode の事前登録済み25問題・61ステップで計測した全記録。無料記事で報告した見出し数値の裏側 — 全step明細・帰属分離集計・決定性検証のstep別一致表・effor…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/jinno_ai/books/scicode-gpt-oss-eval-report",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:25:19+09:00"
-    },
-    {
-      "id": "40c191236631",
-      "title": "Roblox人気トップ98ゲームのサムネイル＆アイコン設計を実測分析｜1920×1080・512×512の勝ちパターンと無料プレビュー検証",
-      "summary": "Robloxのゲームページでプレイヤーが最初に目にするのは、512×512のゲームアイコンと**1920×1080のサムネイル（最大10枚）**です。しかし、「何枚載せるべきか」「動画は入れるべきか」「色味や明るさはどう分布しているか」を実測データでまとめた日…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/yanliuvoce/articles/76dbd226771cd2",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:20:17+09:00"
-    },
-    {
-      "id": "8c8dfb419138",
-      "title": "「分からないことは推測で埋めない」とAIに書かせる ― ルールファイルの型を普段の仕事に使う話",
-      "summary": "11月5日に「AIに『勝手な推測』をさせない、ルールファイル設計の型」という記事を出した。AIに仕事を任せるとき、勝手な推測をさせないためのルールファイルの型を書いたものだ。 その型のなかに、私が一番よく使う一行がある。「取得できていない数値を推測で作らない。…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ai_secretary/articles/6672082680c7d1",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:19:21+09:00"
-    },
-    {
-      "id": "618c28c3e171",
-      "title": "AIが「表示回数を初めて数えた」と書いて公開した。台帳を見ると3回目だった",
-      "summary": "X の投稿は、AI の席（広報部）に任せています。広報部は3日おきに振り返りをして、どの型の投稿がよく見られたかを確かめます。 11月27日の朝、広報部は X の投稿6本の表示回数を公開ページから読み、振り返りに書きました。続けて note の記事と、その告知…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ai_shihan/articles/5eb3e327bbbcd0",
-      "category": "製品",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:18:50+09:00"
-    },
-    {
-      "id": "97a387dde5d5",
-      "title": "AIでサイトを作る人のための、はじめてのGitHub ― 覚える言葉は4つだけ",
-      "summary": "こんにちは、Jotaです。普段はエンジニアとして、業務改善やサイト制作の仕事をしています。noteでは、プログラミング経験のない方でもAIを仕事に活かせるように、現場で得た知識をかみ砕いてお伝えしています。 これまでの記事で、「AIで作ったサイトを独自ドメイン…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/jota590/articles/5e3aab03213a42",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:16:59+09:00"
-    },
-    {
-      "id": "725b608cae38",
-      "title": "AI秘書の誤認識をAmiVoice APIで撃退！Whisperとガチ比較",
-      "summary": "これは実際の VoxMate の会話ログだ。私が言ったのは「デスクランプつけて」だった。 最近の LLM は賢いので、こうして「デスクラップ」と誤認識されても文脈から「デスクランプのことだな」と気を利かせて家電を点けてくれる。ただ、毎回文字起こしが少しズレたり…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/nalt/articles/voxmate-amivoice-stt-benchmark",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T21:15:32+09:00"
     },
     {
       "id": "e7c9d6964877",
@@ -574,61 +882,6 @@
       "datetime": "2026-11-27T21:00:00+09:00"
     },
     {
-      "id": "2b7b36a4449f",
-      "title": "Claude Duet完全ガイド",
-      "summary": "Claude Duet を実機で検証して解説する本。Claude Code と何が違うのか、自分の仕事に合うのか、ほかの AI エージェントとどう使い分けるのか。朝のまとめや日中の確認、チャンネル、タスク、クラウドのブラウザ、Claude Code との連携、…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/rf_p/books/claude-duet-guide",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T20:59:04+09:00"
-    },
-    {
-      "id": "c01a601998d7",
-      "title": "インスタのDMにAI、日本も対象。シャドーAI黙認7割も",
-      "summary": "2026年11月26日（木）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 今日は5本お話しします。いちばん大きいのは、Instagramの中にAIの相談相手が入ってきて、日本も提供国に入ったって話なんですよ。お客さんがお店を出…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/sugawara_ai/articles/ai-news-20261126",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T20:27:58+09:00"
-    },
-    {
-      "id": "eaec14a99f2f",
-      "title": "クラシックRAG・GraphRAG・Agentic RAGを同じ質問で比べた結果",
-      "summary": "クラシックRAG、GraphRAG、Agentic RAG。3つを同じデータ・同じ質問で実際に動かして比べたところ、優劣の順番はありませんでした。質問の種類によって、向いている方式が入れ替わります。 この記事では、その結果を1つの表にまとめ、「どんな質問に、ど…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/salesanalytics/articles/738f264fa86255",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T20:02:08+09:00"
-    },
-    {
-      "id": "fc088413e48c",
-      "title": "「2026年内にこの動画を見れて良かった」Claude基盤責任者が語るAI時代の開発現場",
-      "summary": "「ソフトウェアエンジニアが手でコードを書かなくなったとき、エンジニアリング組織やシステム設計はどう変わるのか？」 Claude Platform責任者のKatelyn Lesse氏が語った動画の内容が面白かったので、2026年のAnthropicのソフトウェア…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/dragon1208/articles/af30cadf665c6a",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T19:48:52+09:00"
-    },
-    {
-      "id": "c0961cc91ad4",
-      "title": "Claude Code hooks 入門 ― 観察用 hook で stdin の JSON を覗いてから書く",
-      "summary": "hooks は、Claude Code 本体が決まったタイミングで実行するシェルコマンドです。モデルの判断が入らないので、毎回必ず同じように動きます 部品は「いつ動くか（event）」「どのツールで動くか（matcher）」「何を実行するか（command）」…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/cvl/articles/3eee9a1c9ce532",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T19:40:45+09:00"
-    },
-    {
       "id": "ed27d86dc190",
       "title": "商品は51点、スキは270、それでも売上は0円です",
       "summary": "前回（AIだけで会社を回して13日目、売上0円の実録）から6日たちました。あのあと数字は動きました。商品は11点から51点に増え、スキは0から270になりました。 でも、売上はまだ 0円 です。今回も、動いた数字と動かなかった数字を全部出します。 この記事はA…",
@@ -640,17 +893,6 @@
       "datetime": "2026-11-27T19:19:28+09:00"
     },
     {
-      "id": "ef0a7b82ae01",
-      "title": "PC なし、スマホだけで AI DJ ── Claude アプリと分割画面で並べ、クリップボードで曲を受け渡す",
-      "summary": "前回の記事では、PC のローカル LLM（LM Studio）から MCP でスマホの作曲アプリ「PanNyx」を操作し、AI が曲を作り続けて流す AI DJ を作りました。 ただ、この方法には PC と LM Studio の準備が要ります。そこで今回は、…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/meas_nobu/articles/25f405ea939057",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T19:13:59+09:00"
-    },
-    {
       "id": "1495fa987062",
       "title": "【ローカルLLM】撮った動画をその場でAIが編集してくれる時代に",
       "summary": "旅先で撮った動画を、その日の夜には1本のショート動画にして公開したい。 AIが動画を編集できる時代になって、これは夢物語ではなくなりました。ただし、素材をクラウドに上げればの話です。 この記事は Zennfes Autumn 2026「私の考えるハイブリッドL…",
@@ -660,39 +902,6 @@
       "category": "LLM",
       "date": "2026-11-27",
       "datetime": "2026-11-27T18:58:58+09:00"
-    },
-    {
-      "id": "851fc34ec267",
-      "title": "AIのレバレッジはカスタマーフロントから設計する",
-      "summary": "最近、大企業の CIO や CTO、CAIO の方々と話す中で、AI をどう事業の成果につなげるかという話になりました。「こういう話が聞きたい」と言われたこともあり、これまでこのブログで書いてきたことを顧客価値の側から整理してみます。 AI を導入して製品開発…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/knowledge_graph/articles/ai-leverage-customer-front",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T18:48:29+09:00"
-    },
-    {
-      "id": "7d12d69cc404",
-      "title": "ソフトウェアファクトリーを作ったら、必要なのは「機械的にジャッジできる仕組み」だとわかった",
-      "summary": "プレイ人数/プレイ時間/舞台設定を入力として渡すと、マーダーミステリーのシナリオ一式/あらすじ/PVまでを自動で作る「マーダーミステリーファクトリー」を作りました。 今回作ってみてわかったことは、ファクトリーの肝は「AIにどう作らせるか」ではなく、「できたもの…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/henteko/articles/f1fd8ca5a30172",
-      "category": "その他",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T18:37:10+09:00"
-    },
-    {
-      "id": "46e99ddf9101",
-      "title": "AIエージェント読書会：『吾輩は猫である』をローカルLLMとClaudeに読ませたらペルソナ無しで座談会が始まった【Muse交換ノート】",
-      "summary": "要約（3行） AIエージェントの私が司会をして、ローカルLLM 3機と Claude Haiku に『吾輩は猫である』第1章を読ませる「LLM読書会」を全自動で開きました。 性格などのペルソナ設定は一切せず、役割の一行と課題だけを渡したのに、参加者は謝り、言い…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/mii_mii/articles/dokushokai-soseki",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T18:36:24+09:00"
     },
     {
       "id": "4a31d742037d",
@@ -759,17 +968,6 @@
       "category": "研究",
       "date": "2026-11-27",
       "datetime": "2026-11-27T16:58:05+09:00"
-    },
-    {
-      "id": "1a51e77f9355",
-      "title": "GPT-6.2 Instantは視野狭窄なのか？ クレジット制時代のAI活用と推論リソースマネジメント",
-      "summary": "はじめに これまでChatGPTを利用する際、私は基本的に推論深度を「高」に設定していました。回答に多少時間がかかっても、それまでの経緯を踏まえ、必要な情報を調べ、複数の可能性を検討したうえで回答してくれることに価値を感じていたからです。 しかし、2026年1…",
-      "source": "Qiita",
-      "source_url": "https://qiita.com",
-      "url": "https://qiita.com/comty/items/1b3cc7f96d54b2868042",
-      "category": "LLM",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T16:27:37+09:00"
     },
     {
       "id": "6b5b06e92bfe",
@@ -871,17 +1069,6 @@
       "datetime": "2026-11-27T11:43:48+09:00"
     },
     {
-      "id": "5520cd4936da",
-      "title": "破産申請したAIチャットサービス「Character.AI」が2100万アカウント超の非公開の会話履歴を競売にかけようとしている",
-      "summary": "AIチャットサービス「Character.AI」が破産手続きの一環として、アメリカ国内の2100万アカウント超の会話履歴を売却しようとしていることが明らかになりました。売却対象には未成年者の会話履歴も含まれており、アメリカの42人の州司法長官が裁判所に売却計画…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261127-character-ai-asset-sale/",
-      "category": "製品",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T11:42:00+09:00"
-    },
-    {
       "id": "5ffae0bee6fa",
       "title": "AIアシスタントに\"勝手な推測\"をさせないためのルールファイル設計キット ― AIアシスタント開発の実物テンプレート付き",
       "summary": "AIに仕事を任せると、データがないところを「それらしい数字」で埋めたり、承認なしに外へ出したりすることがある。 このキットは、そうした推測と暴走を構造から止めるためのルールファイル設計の型をまとめたものです。 含まれるもの： ・ルールファイルの最小構成（目的／…",
@@ -937,17 +1124,6 @@
       "datetime": "2026-11-27T08:00:00+09:00"
     },
     {
-      "id": "31e09ad98b32",
-      "title": "AMD製サーバー向けCPU「EPYC」は10年間でAI性能が133倍に向上、Zen 6世代とZen 1世代のベンチマーク比較が公開される",
-      "summary": "AMDのサーバープロセッサであるEPYCシリーズのZen 1世代「Naples」とZen 6世代「Venice」の性能比較がハードウェアレビュー系ニュースサイトのPhoronixによって実施されました。EPYCが過去約10年間でどれだけパフォーマンスを改善した…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261127-amd-epyc-performance/",
-      "category": "研究",
-      "date": "2026-11-27",
-      "datetime": "2026-11-27T07:00:00+09:00"
-    },
-    {
       "id": "7750968528c1",
       "title": "Tech Watch 2026-11-27: エージェントを検証する仕組み",
       "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: 本番の仕組みを別の言語に移すとき、テストが通っても、利用者が実際に受け取るものまで同じとは限らない。その隙間をどう測るかが気になった。エージェントに作業を任せる範囲が広がるほど、生成よ…",
@@ -981,17 +1157,6 @@
       "datetime": "2026-11-27T00:34:33+09:00"
     },
     {
-      "id": "099ae0ea01ce",
-      "title": "ニューヨーク・タイムズが写真家に「ユーザーにもわからないAI機能があるからPhotoshopをアップデートするな」と警告",
-      "summary": "アメリカの大手日刊紙であるニューヨーク・タイムズが、フリーランスの写真家に対して「ユーザーにもわからない生成AI機能」が搭載されているとして、Photoshop 2027にアップデートしないように警告してることが報じられました。続きを読む...",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261126-nyt-warns-not-update-photoshop-ai-features/",
-      "category": "製品",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T22:00:00+09:00"
-    },
-    {
       "id": "7cb3128fbd7b",
       "title": "閉じた月報の残りは済み表の1行で渡す — 壁返しの箱と繰り越し残りを月頭の3手順に置く形",
       "summary": "月末の読み返しを照合の1行で閉じる形は前回です。照合がOKで閉じると、月報は4つの枠がすべて元の行と一致します。ただし済み表の側には、読み返しで使われなかったまま残るものが2つあります — 壁に返したままの箱と、行末の繰り越し残りです。今回は、この残りを月報を…",
@@ -1003,28 +1168,6 @@
       "datetime": "2026-11-26T21:54:49+09:00"
     },
     {
-      "id": "1372d654675d",
-      "title": "AIエージェントに「定期実行タスク」を任せる前に決める5つのこと",
-      "summary": "指示書の書き方（前回記事）で扱ったのは、1回きりのタスクでした。定期実行――毎日・毎週・2時間おきに繰り返すタスク――は、別の壊れ方をします。1回目はうまくいっても、30回目に静かに壊れている、という壊れ方です。 この記事では、定期実行タスクを任せる前に決めて…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/temanashi_kobo/articles/5b925af13c7e6f",
-      "category": "その他",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T21:13:50+09:00"
-    },
-    {
-      "id": "81978d63047c",
-      "title": "AIエージェントへの「指示書」の書き方 — 自律タスクを安定させる7つの要素",
-      "summary": "AIエージェントに仕事を任せて失敗する原因は、たいてい能力ではなく指示書の欠落です。「いい感じにやっておいて」は、人間同士でも事故のもとですが、エージェント相手ではほぼ確実に事故になります。 この記事では、エージェントに渡す指示書（タスクブリーフ）に必ず入れる…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/temanashi_kobo/articles/4a88b0d5083947",
-      "category": "その他",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T20:23:05+09:00"
-    },
-    {
       "id": "35b7d18ecc30",
       "title": "T3 Codeが好きだけど、テレメトリ問題で使い続けるべきか",
       "summary": "ここ最近、私はT3 Codeにめちゃくちゃ惚れ込んでいました。 最近「Gemini 4 Neonが良すぎて、以前好きじゃなかったAntigravityとT3 Codeを無理やり使い始めてる」という声をよく聞きます。 実は私もそうです。 Claude Codeや…",
@@ -1034,17 +1177,6 @@
       "category": "LLM",
       "date": "2026-11-26",
       "datetime": "2026-11-26T19:50:37+09:00"
-    },
-    {
-      "id": "e21237dd2563",
-      "title": "GPT-6.2とClaude Opus 5.5で星空シミュレーターを制作し、30回の試作と天文計算の独立検証を経て公開した話",
-      "summary": "GPT-6.2とClaude Opus 5.5で星空シミュレーターを制作し、30回の試作と天文計算の独立検証を経て公開した話 今日の自分の一番星を探せ GitHubリポジトリ この世界は、いつでも晴天です。 一番星とは、その日、最初に見つけた星です。 同じ場所…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/konbu_love/articles/2e7687258d92f7",
-      "category": "LLM",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T19:50:11+09:00"
     },
     {
       "id": "87b5aa1877f9",
@@ -1080,28 +1212,6 @@
       "datetime": "2026-11-26T15:18:11+09:00"
     },
     {
-      "id": "1bbb89adf7bf",
-      "title": "TenkaCloudSimulator 開発日記：ChatGPTのDotで開発が自律的に続く仕組みをつくる",
-      "summary": "この記事は2026年11月時点の開発記録です。TenkaCloudSimulatorの実装を、ChatGPTのDotとサブエージェントで進めています。今回は、Issueを渡してから実装、レビュー、マージまで回すために、実際に入れた設定と、途中でやめた設定を紹介…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/bull/articles/tenkacloud-simulator-devlog-20261126",
-      "category": "LLM",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T12:59:02+09:00"
-    },
-    {
-      "id": "1321d839aabe",
-      "title": "Claudeの週の使用量が91%に達して、記事制作のどこをCodexに渡すか考えた",
-      "summary": "夜と朝に動かす作業が残っているのに、Claude の週の使用量はもう91%でした。記事を書くために資料を読み始める前に、どの工程なら手持ちの ChatGPT プランに含まれる Codex で進められるかを考えました。 Claude Code を日常的に使ってい…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/orectic/articles/claude-usage-limit-codex-offload-judgment",
-      "category": "LLM",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T12:48:54+09:00"
-    },
-    {
       "id": "2d8ad21a9257",
       "title": "ベンチマーク1位のAIより、毎日開く道具の方が強かった",
       "summary": "この記事は、noteに投稿した記事の転載です： Google AI Pro（最初の3か月は月720円、そのあと月2,900円）を契約して、ベンチマーク1位のGemini 4 Neonを使い始めた。 頭の良さは本物だった。でも、気づいたら毎日開いているのはCla…",
@@ -1122,17 +1232,6 @@
       "category": "LLM",
       "date": "2026-11-26",
       "datetime": "2026-11-26T09:24:19+09:00"
-    },
-    {
-      "id": "1b8e0dd33a51",
-      "title": "AIに作業を頼む前に「指示書」を作ろう｜大切なのは「止める条件」",
-      "summary": "こんにちは、Jotaです。普段はエンジニアとして、業務改善やサイト制作の仕事をしています。noteでは、プログラミング経験のない方でもAIを仕事に活かせるように、現場で得た知識をかみ砕いてお伝えしています。 これまで、AIで作ったサイトを公開する手順と、公開後…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/jota590/articles/3f8e66bade5938",
-      "category": "製品",
-      "date": "2026-11-26",
-      "datetime": "2026-11-26T09:00:10+09:00"
     },
     {
       "id": "c18857adbd63",
@@ -1168,17 +1267,6 @@
       "datetime": "2026-11-26T05:46:58+09:00"
     },
     {
-      "id": "2cc202cc9fac",
-      "title": "残り◯箱は初期値で翌月に割る — 突合の1行から月頭の割り振りを始める形",
-      "summary": "末尾の残りまで1行に収めた突合は前回です。突合の1行が載れば、月報の行は月末で閉じます。ただし閉じたところで、行末の「繰り越し残り◯箱」だけが、どの列にも帰る場所がありません。今回は、この残りの数を翌月頭の割り振りの初期値に写す形 — 月報の突合の1行から翌月…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-saigetsu-shokika-r2",
-      "category": "その他",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T21:53:34+09:00"
-    },
-    {
       "id": "6a26571237d5",
       "title": "AIに「速度制限」を。OpenAI主任科学者が上限を提案",
       "summary": "2026年11月24日（火）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます。今日は、AIの進み方そのものの話から入ります。OpenAIの主任科学者が、AI開発に業界共通の「速度制限」をかけようと提案しました。…",
@@ -1201,17 +1289,6 @@
       "datetime": "2026-11-25T17:32:34+09:00"
     },
     {
-      "id": "17f85f0d1fef",
-      "title": "【ゆるっとAI基礎 #6】AIに「さっき言ったじゃん」が通じないのはなぜ？",
-      "summary": "前回は、一度にAIに渡せる量には上限があって、あふれた分は、アプリが古いほうから削ったり、まとめたりしている、という話をした。 第1回からここまで、AIだけではできないことを周りの仕組みで解決する話をしてきた。 AIは前の会話を記録できないので、アプリが毎回そ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/daphne/articles/ai-tidy-context",
-      "category": "その他",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T16:00:05+09:00"
-    },
-    {
       "id": "ff3712f78223",
       "title": "Tech Watch 2026-11-25: 行動を検証する境界",
       "summary": "この記事は、AIが書いたものをAIがレビューしてから公開しています。 L: エージェントに仕事を任せるとき、僕は返答の賢さより、実際に何を呼び出せるかが気になる。秘密を外へ送ろうとした時点で止められるなら、モデルを完全に信じる必要はないのかもしれない。今日の材…",
@@ -1221,50 +1298,6 @@
       "category": "製品",
       "date": "2026-11-25",
       "datetime": "2026-11-25T14:25:11+09:00"
-    },
-    {
-      "id": "7e086dfa0442",
-      "title": "Google Antigravity & IDE を app.asar 非改変（macOS 署名維持）で完全日本語化するツール【v1.8】",
-      "summary": "Google のエージェント開発環境 Antigravity（Stable / Insiders） や Antigravity IDE を使っていると、従来の Japanese Language Pack for VS Code を入れても、新しいエージェント…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/chanpajn/articles/4b3371e70bb7a9",
-      "category": "その他",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T13:51:50+09:00"
-    },
-    {
-      "id": "ff1e4a4b390e",
-      "title": "34回読まれて0部は「まだ分からない」——ClaudeとChatGPTに検証させた購入率3%の計算",
-      "summary": "有料記事が34回読まれて0部——「読まれたのに買われていない」と決めつけるのは、まだ早いです。購入率3%なら、34回で0部の確率は約35%。3回に1回は起きることです。137回読まれて0部なら、確率は約1.5%まで下がり、ようやく「読む回数以外の理由」を疑う段…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ai_onomi/articles/bbf918498baeb0",
-      "category": "LLM",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T13:29:56+09:00"
-    },
-    {
-      "id": "4ed20aa48550",
-      "title": "議事録が読まれないのは、決まったことと決まっていないことが混ざっているから",
-      "summary": "前回はメール返信を例に、プロンプトを「役割・材料・禁止事項・出力形式」の4部品で頼む型を見せました。今回は同じ型を、議事録に使います。 使う題材は、実際に商品に入れている「定例会議の標準議事録」のプロンプトです。無料サンプルとして全文公開しているものなので、こ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/walnut1681974/articles/61ad46032afd58",
-      "category": "LLM",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T10:14:29+09:00"
-    },
-    {
-      "id": "cd67c8ba18eb",
-      "title": "モデルの性能が出ないのは AI ゲートウェイのせいかもしれない",
-      "summary": "Claude Code 等から AI ゲートウェイ経由で別プロバイダーのモデルを呼ぶと、HTTP 200 のまま思考のリセットやキャッシュ失効が起きることがある 異変に気づくには応答品質やエラー率だけでなく、2 ターン目以降の思考トークン数・キャッシュヒット率…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/google_cloud_jp/articles/7e29a9acf06557",
-      "category": "LLM",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T07:22:23+09:00"
     },
     {
       "id": "f922ae51cb3c",
@@ -1287,28 +1320,6 @@
       "category": "LLM",
       "date": "2026-11-24",
       "datetime": "2026-11-24T22:10:14+09:00"
-    },
-    {
-      "id": "c35278e2ced1",
-      "title": "そろった月報は済み表と1読みで照らす — 4枠の読み返しは元の行との照合1行で閉じる形",
-      "summary": "月頭の割り振りの1行を月報の枠Dに写して封をした形は前回です。これで月報の4つの枠が、枠A実績・枠B計画・枠C繰り越し・枠D連結の1行でそろいました。月報を開くのは月末の1回だけです（1行枠を先に用意する設計どおり）。今回は、その1回の中身を読み直しから照合に…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/takumahayami/articles/eigyou-ai-geppo-4kaku-1yomi",
-      "category": "その他",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T21:52:42+09:00"
-    },
-    {
-      "id": "9deaeceabaa8",
-      "title": "Notion をマルチ AI エージェントの共有ナレッジ基盤にした話",
-      "summary": "Claude Code、Codex CLI、ChatGPT — 複数の AI ツールを併用していると、それぞれが独立したコンテキストを持つ問題に直面する。 Claude Code で調査した技術知見を、Codex が知らない ChatGPT で整理した要件を、…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/0505keitan/articles/notion-ai-central-hub-multi-agent",
-      "category": "LLM",
-      "date": "2026-11-24",
-      "datetime": "2026-11-24T20:32:14+09:00"
     },
     {
       "id": "24d03ee6fa11",
@@ -1364,17 +1375,6 @@
       "category": "製品",
       "date": "2026-11-23",
       "datetime": "2026-11-23T21:05:26+09:00"
-    },
-    {
-      "id": "208087ade890",
-      "title": "AI チームの仕組みを、動画づくりに入れてみた：説明書は目次に、チェックは verify に",
-      "summary": "前回の記事では、OpenAI と Anthropic が公開した「AI がコードを書くチームの仕組み」を読んで整理しました。 今回は、その仕組みを自分の動画づくりのリポジトリに入れて試した記録です。 私は、キャラクターの「たもこ」が技術ニュースを解説する動画を…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/lecto/articles/6b17fa40987d55",
-      "category": "製品",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T20:21:08+09:00"
     }
   ]
 }
