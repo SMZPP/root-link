@@ -2,61 +2,6 @@
   "date": "2026-12-02",
   "articles": [
     {
-      "id": "4979e7e1b287",
-      "title": "Gemini APIで高額請求されないために、支出上限(spend cap)で気をつけること",
-      "summary": "Gemini APIで思わぬ請求が来た、という話を最近よく見ます。無料枠のつもりが有料になっていた、エージェントが回り続けていた、などです。Google AI Studioにも支出上限ができたので、どこまで効くのかを公式ドキュメントで確認しました。 1. 請求…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/saihu/articles/3b545d2b1b7cdc",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T21:38:42+09:00"
-    },
-    {
-      "id": "7117c122f58d",
-      "title": "yfinance × Pydantic × Gemini API で判断理由を構造化出力する自動売買検証Bot（コロナショック検証つき）",
-      "summary": "免責事項（金融商品取引法上の位置づけ） 本記事は Python と Gemini API を用いたソフトウェア設計・バックテスト基盤構築および個人的な検証ログの技術解説です。特定の金融商品の売買を推奨・助言・収益保証するものではありません。 Python で自…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/zubora_ai_2211/articles/d7827e0ab697bd",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T21:33:05+09:00"
-    },
-    {
-      "id": "19e38984bec0",
-      "title": "Gemini-3.5-flash-lite移行におけるパラメータ設計とモデル設定のプラクティス",
-      "summary": "この記事では、提供終了予定のモデルからgemini-3.5-flash-liteへ既定モデルを移行する際の設定方法と、リダイレクト時に無視されるパラメータの事前削除による設計のポイントが分かります。 移行時はgemini-3.5-flash-liteを既定モデ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/my_agent_works/articles/gemini-3-5-flash-lite",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T20:16:00+09:00"
-    },
-    {
-      "id": "69533f8deaea",
-      "title": "連載の構成を、一次資料から決めるべきか？",
-      "summary": "Human–AI Dialogue × ログ探索 第3回 ChatGPTの対話ログから34件の会話を抽出し、8つのテーマに整理できました。topicsは記事を書くための索引として機能すると考えています。次は、この資料を使って英語圏向けの連載構成を検討します。 …",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/seconddeep/articles/e552d04bf7bfb0",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T20:10:05+09:00"
-    },
-    {
-      "id": "a26771a91566",
-      "title": "Antigravity Orchestratorを54 PR実測——裏側のモデル比率と、『舐めプ』",
-      "summary": "最近 Antigravity に追加された Orchestrator モード（gemini-pro-orchestrator-neon）をめぐって、SNS やコミュニティでこんな声をよく見かけます。 「上位の Neon を選んでいるはずなのに、裏側ではかなりの…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/cityth/articles/2026-11-antigravity-orchestrator-bench",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T17:42:01+09:00"
-    },
-    {
       "id": "0b1b3564290d",
       "title": "ChatGPTとCodexの利用枠は12月から共有へ：Instant・Thinkingとトークン計上の違い",
       "summary": "日々の開発で得た知識を発信しながら、「あったら便利」「作ってみたい」と思ったアイデアを形にしています。 これまでに、グループ旅行アプリ Trip Supporter、スコア管理サービス PointPia、リアルタイム共有サービス JustNow などを開発しま…",
@@ -66,28 +11,6 @@
       "category": "LLM",
       "date": "2026-12-02",
       "datetime": "2026-12-02T17:04:55+09:00"
-    },
-    {
-      "id": "585ac148f356",
-      "title": "Google公式推奨：Geminiプロンプト精度を上げる4大要素と実装パターン",
-      "summary": "本記事はテックメディア ggnn.tech の解説記事をベースにした技術要約版です。 引用元（一次ソース）：Gemini のプロンプトの記述に関するヒントをご覧ください。 - Google Workspace ラーニング センター ペルソナ（役割）: 専門性・…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/adopture/articles/0621e9f612c44d",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T14:01:11+09:00"
-    },
-    {
-      "id": "b26758b9a751",
-      "title": "別AIへの引き継ぎはなぜうまくいかないのか｜実測から作った引き継ぎスキル",
-      "summary": "長いチャットが重くなった時や、得意分野に合わせて Claude Code・ChatGPT・Gemini を行き来したい時、普通に「今までの会話をまとめて」と頼んで新しいチャットへ移すと、だいたい同じ壊れ方をします。 検討してやめたはずのボツ案を、もう一回提案さ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/anit/articles/c3904022b0dc1e",
-      "category": "LLM",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T13:41:30+09:00"
     }
   ]
 }
