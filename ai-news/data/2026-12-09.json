@@ -2,105 +2,6 @@
   "date": "2026-12-09",
   "articles": [
     {
-      "id": "f77fd97cc99c",
-      "title": "東京とソウルは同じUTC+9なのに四柱推命の時柱がズレる理由：真太陽時・均時差・2027年立春（丁未）の厳密計算とMIT公開MCPサーバー",
-      "summary": "東アジア圏の暦計算や四柱推命（八字・BaZi）のツール、あるいは LLM 向けの占い・暦 MCP サーバーを開発する際、最もバグやハルシネーションが起きやすいのがタイムゾーンと真太陽時（Apparent Solar Time）の境界です。 たとえば 東京（東経…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/cardmove/articles/151ae1ba64c2f1",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:42:14+09:00"
-    },
-    {
-      "id": "b17d08ef24fb",
-      "title": "メールをクラウドAIに渡さない：自宅PC＋Gemma 4＋Gmail API（readonly）で重要メールを自動抽出・要約する仕組み",
-      "summary": "用途別に複数の Gmail アカウントを使っていると、毎朝それぞれの受信トレイを開いて「クレジットカードの請求」「配送連絡」「不正ログイン警告」が埋もれていないか確認するだけでも地味に手間がかかります。 最近はクラウド型の秘書 AI ツールも増えており、それら…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/isana_glasses/articles/6cf0e8fb1c4d03",
-      "category": "その他",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:16:30+09:00"
-    },
-    {
-      "id": "a2ba481a76db",
-      "title": "16GB Macで27Bを動かしたあと、128GBのノートに何を載せたいか — 日本語文書エージェントをローカルで評価する構想",
-      "summary": "以前、M2 Pro・メモリ16GBのMacで、三値量子化されたBonsai 2 27Bを動かした。セットアップにはつまずいたが、最終的にはllama.cppで起動できた。モデルのロードには43秒かかり、生成速度は約10トークン/秒だった。 27B級のモデルが手…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/masahiroid/articles/local-japanese-doc-agent-128gb",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:14:45+09:00"
-    },
-    {
-      "id": "fbc11100f010",
-      "title": "海外AI記事ウォッチ #1：人のレビューは「全部見る」から「置き場所を決める」へ",
-      "summary": "今週（2026 年 11 月 30 日〜12 月 6 日）に読んだ海外記事から 5 本を選びました。大きなニュースは暗号の話でしたが、残りの 4 本は別々の会社が書いたのに、同じ問いを扱っていました。AI が書くものの量に、人の目がもう追いつかない。では、人の…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w49",
-      "category": "その他",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:13:25+09:00"
-    },
-    {
-      "id": "c5d2080907c1",
-      "title": "VRAM 8GB・24時間常駐AI執事のハイブリッドLLM構成 ― 実測で決めたクラウドとローカルの分け方",
-      "summary": "私は自宅のPCで、家族が毎日使うAI執事「Tsukumo」を24時間動かしています。話しかけると聞き取り、考えて、家電の操作や調べものをして、声で返事をします。実験用の試作品ではなく、生活の中で使う前提のシステムです。 この記事の主張は1つです。ハイブリッド構…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ferretbites/articles/5ad2a402e5ca2b",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:04:53+09:00"
-    },
-    {
-      "id": "ba690b1004d9",
-      "title": "無料枠で要約したAHCの解説525件を、Surface Laptop Ultraならどこまで手元に移すか",
-      "summary": "AtCoder Heuristic Contest（AHC）の過去 75 回について、参加者が書いた解説 525 件を言語モデルで要約し、検索できるサイトにしました。要約には、さくらインターネットの「さくらのAI Engine」で動く gpt-oss-120b…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hikari30/articles/hybrid-llm-ahc-writeup-index",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:03:05+09:00"
-    },
-    {
-      "id": "c26a3d4b8d79",
-      "title": "GPUはできるだけ使わない。Claude Codeの雑務をローカルLLMとクラウドで分けて任せる",
-      "summary": "個人で Kaggle や SIGNATE のコンペをいくつも並行して進めています。実装、実験の実行、提出、進捗の報告は、ほとんど Claude Code に任せています。自分は方針を決めて、結果を見る役です。結果は Slack に通知させて、スマホで読んでいま…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hikari30/articles/local-llm-hybrid-claude-code",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:02:46+09:00"
-    },
-    {
-      "id": "c01ab389001f",
-      "title": "AIがAHCで優勝したあと、人の差はどこに残るのか",
-      "summary": "2025 年 12 月 14 日の AHC058（4 時間の短期コンテスト）で、Sakana AI の ALE-Agent が 804 人の中で 1 位になりました。AI が AHC で優勝したのは初めてです。その 5 か月前の 2025 年 7 月には、世界…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hikari30/articles/ahc-ai-era-what-makes-difference",
-      "category": "その他",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T23:02:33+09:00"
-    },
-    {
-      "id": "0633c7f0a33c",
-      "title": "Web制作の1案件を、Claude Codeの自作スキルでどう回しているか（3本を全文公開）",
-      "summary": "Web制作の現場で、ディレクションとコーディングをしています。1案件の流れのほとんどをClaude Codeのスキルに乗せました。 この記事では、案件のどの工程をどのスキルに任せているかを一覧にし、作りながら分かったコツを4つ書きます。最後に、単独で使える3本…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/tatetsuke/articles/159927d319b015",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T22:47:39+09:00"
-    },
-    {
       "id": "75a44c5e3dba",
       "title": "Claude Codeでセリフ191行を声に。15行まとめるとずれた",
       "summary": "セリフ191行を声にしようとして、1日の回数制限にぶつかりました。声を作る Google の Gemini TTS（文字を声にするAI）は、無料枠だと1日に読ませられる回数が決まっています（回数はモデルやプランで変わります。ぼくの環境では1日に数十回もできませ…",
@@ -121,61 +22,6 @@
       "category": "LLM",
       "date": "2026-12-09",
       "datetime": "2026-12-09T22:25:41+09:00"
-    },
-    {
-      "id": "e7ffe450d490",
-      "title": "「2026年のAIまとめ」をOpenRouterが発表、2026年はAIエージェントが使用するトークン数が人間を上回る",
-      "summary": "複数のAIモデルを統一されたAPIで利用できるサービス「OpenRouter」が、2026年の利用実績からAIの動向をまとめました。2026年はOpenRouter上で合計3.13京トークンが消費されたとのことです。続きを読む...",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261209-openrouter-state-of-ai/",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T21:00:00+09:00"
-    },
-    {
-      "id": "fa0c0b5e4d71",
-      "title": "写真や動画から3D空間を生成できるフィジカルAI向け基盤モデル「Vega」をNiantic Spatialが発表",
-      "summary": "Niantic SpatialがフィジカルAI向け実世界基盤モデル「Vega」を発表しました、Vega 登場 | Niantic Spatial, Inc.https://www.nianticspatial.com/blog/vegaVega：あらゆる空間デ…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261209-vega-niantic-spatial/",
-      "category": "その他",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T20:27:00+09:00"
-    },
-    {
-      "id": "329f5483a36b",
-      "title": "AI「Claude」で数学の難問「ABC予想」など複数の重要な予想を証明したとAnthropicの研究者が発表",
-      "summary": "AI開発企業のAnthropicに所属する数学者のレベント・アルポゲ氏が、AIモデルの「Claude」を活用して数学の難問として知られる「ABC予想」や「ヴォイタ予想」など数論における複数の重要な予想の証明に成功したと発表しました。アルポゲ氏は2026年11月…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261209-claude-math-statements/",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T19:52:00+09:00"
-    },
-    {
-      "id": "20ebe7155961",
-      "title": "暗号研究へのAI利用を制限する動きがなぜ問題なのかを暗号学者が解説",
-      "summary": "2026年11月末、「AIがインターネットの安全性を支える暗号技術を突破した」といううわさが広まって以降、政府機関やAI開発企業によって暗号研究へのAI利用を制限する動きが急速に進んでいます。これに対しアメリカ・ミシガン大学の暗号研究者であるポール・グラブス助…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261209-restricting-llm-cryptography-research-bad/",
-      "category": "研究",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T19:00:00+09:00"
-    },
-    {
-      "id": "3758507a8271",
-      "title": "「Windows Update」2026年12月版の修正対象はゼロデイ脆弱性4件を含む過去最多の1541件、OpenAIのDaybreakモデルを使用して見つかった脆弱性も",
-      "summary": "Windowsのセキュリティ更新プログラムやバグ修正を配信する毎月恒例のWindows Updateが公開されました。2026年最後の「Patch Tuesday」アップデートは、2025年最後に配信された「最悪のPatch Tuesday」と並ぶほど大量の脆…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261209-windows-update/",
-      "category": "製品",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T18:50:00+09:00"
     },
     {
       "id": "ba05d065a08a",
@@ -255,17 +101,6 @@
       "datetime": "2026-12-09T10:46:43+09:00"
     },
     {
-      "id": "91fcbb2decc3",
-      "title": "Looker User Meetup #7 参加レポート：AI 時代の LookML と Agentic BI",
-      "summary": "株式会社 MBK デジタルの古畑です。 2026 年 11 月 27 日 (金) に Google 渋谷オフィスで開催された、Jagu'e'r（Japan Google Cloud Usergroup for Enterprise）データ利活用分科会主催の「L…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/mbk_digital/articles/437e60384f08f5",
-      "category": "その他",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T10:15:46+09:00"
-    },
-    {
       "id": "bfd7905aa3c0",
       "title": "「それ、ChatGPTでよくない？」への回答",
       "summary": "データソリューション事業部の平野です。 突然ですが最近、よくこういう台詞を耳にしませんか？ 「それ、AIに聞けば分かるのでは？」 「そのシステム、ChatGPTで同じことができるのでは？」 最近私はこういうような台詞をいたるところで見聞きしたため、 これらの問…",
@@ -277,17 +112,6 @@
       "datetime": "2026-12-09T10:00:06+09:00"
     },
     {
-      "id": "32ff638f26a8",
-      "title": "BigQueryだけでRAGを作る （ベクトルDBなし、SQLだけで検索拡張生成）",
-      "summary": "この記事は Google Cloud Japan Advent Calendar 2026 9 日目の記事です。 みなさんこんにちは！Google Cloud JapanでAIコンサルタントをしている葛木美紀です。 皆さんは、社内データを使ったRAGを作ろうと…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/google_cloud_jp/articles/3_bigquery-only-rag",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T09:31:16+09:00"
-    },
-    {
       "id": "bd7b7ebed7be",
       "title": "「今後確認しない」で鍵が漏れた？AI便利機能の落とし穴",
       "summary": "2026年12月7日（月）のAIニュース完全解説版。図解を見れば本文を読まなくても分かる形にしています。 おはようございます、菅原です。今日はAIの「便利さの裏側」の話が中心です。確認を飛ばすボタンから鍵が漏れた件。1日分の数字を年換算した、という話。評価額$…",
@@ -297,39 +121,6 @@
       "category": "ビジネス",
       "date": "2026-12-09",
       "datetime": "2026-12-09T07:12:43+09:00"
-    },
-    {
-      "id": "3ece26cb7230",
-      "title": "Nano Banana 3 徹底解説：レイヤー分解・精密編集・8Kアップスケールと実践ワークフロー",
-      "summary": "2026年12月8日、Google DeepMind は新しい画像生成・編集モデル Nano Banana 3 を公開しました。従来の「細部を1か所直したいだけなのに画像全体が描き直されてしまう」生成体験から脱却し、オブジェクト単位の空間認識とレイヤー分解を前…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/nathanli200011/articles/9febd3fc730223",
-      "category": "画像生成",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T03:08:24+09:00"
-    },
-    {
-      "id": "4bdd3e179382",
-      "title": "学習用の資料を探す：Gemini Notebookの教科書一覧と引用確認の境界",
-      "summary": "Gemini Notebook（追加した資料をもとに質問できる Google の学習向けノート機能。多機能なノート管理ツールである NotebookLM とは別の製品文脈として提供されています）では、教科書の一覧を開いて提供元や分野から資料の候補を探せます。 …",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kanta13jp1/articles/gemini-notebook-textbook-citation",
-      "category": "LLM",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T02:45:56+09:00"
-    },
-    {
-      "id": "3abe528f46c9",
-      "title": "不具合報告の新たな選択肢「4 コマ漫画」",
-      "summary": "この記事は BABY JOB Advent Calendar 2026 の 9 日目の記事です。 こんにちは、BABY JOB 開発部のミヤギです。 みなさん、不具合の報告を書いていて、気づいたら長文になっていたことはありませんか？ 起きたことを正しく伝えよう…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/babyjob/articles/ef3cd33e6cdf9b",
-      "category": "その他",
-      "date": "2026-12-09",
-      "datetime": "2026-12-09T00:00:08+09:00"
     }
   ]
 }
