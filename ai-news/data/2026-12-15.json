@@ -13,61 +13,6 @@
       "datetime": "2026-12-15T23:57:58+09:00"
     },
     {
-      "id": "887a2f7da05c",
-      "title": "Copilot Fusionにモデル選びを任せると、費用と品質はどう変わるか",
-      "summary": "参考: この記事は2026年12月9日時点の公式ChangelogとDocsをもとに書いています。Fusionが使うモデルや提供範囲は、その後に変わっている可能性があります。 GitHubは2026年10月28日のGitHub Universe 2026で、C…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/headwaters/articles/github-copilot-fusion-2026",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T23:54:00+09:00"
-    },
-    {
-      "id": "eb719f182162",
-      "title": "Muse Ember 1.1 実測 — 最安モデルの推論の癖と仕掛け誤り検出 10/15（厳しく読むと 6/15）【Muse交換ノート】",
-      "summary": "要約3行 Meta の Muse ファミリーで一番安いモデル、Ember 1.1 を OpenRouter（※1）経由で実測しました。無料枠は 2026-12-16 16:59（日本時間）までです 推論の効かせ方に癖がありました。指定なしだと推論が上限を使い切…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/mii_mii/articles/muse-ember-1-1-jissoku",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T23:25:48+09:00"
-    },
-    {
-      "id": "26dfc0760c0b",
-      "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
-      "summary": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_a…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T23:22:59+09:00"
-    },
-    {
-      "id": "cc2a1ac26187",
-      "title": "Sakana AI の Sakana Code で文脈を退避したら、トークンは減ったのに費用は減らなかった",
-      "summary": "Sakana Code CLI(v0.2.1)の middleware(Wasm)で「古い大きなツール結果を短い要約に置き換える」プラグインを自作し、A/B で測った 入力トークンの総量は 26% 減った。しかし費用は平均 +7%(無効 $0.331、有効 $…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/fatcorn753/articles/c4a4b387af2590",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T23:13:08+09:00"
-    },
-    {
-      "id": "aeef32e84c87",
-      "title": "ローカルLLMとWeb検索を組み合わせた実践検証：Gemma 4 12B × LM Studioで見えた可能性とコンテキスト・速度の壁",
-      "summary": "ローカルLLMを日常のチャット用途で運用していると、モデルの知識カットオフ以降の出来事や最新の製品情報に答えられないという壁に必ず突き当たります。 この制約を補う手段として有力なのが、ローカルLLMにWeb検索ツール（Function Calling）を組み合…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/gorn/articles/67703be2105ae7",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T23:12:44+09:00"
-    },
-    {
       "id": "c2ae9ce64133",
       "title": "GPT-6.3のパーシステントモードはいつ使う？Max・Ultraとの違いと使い分け",
       "summary": "同じ不具合の調査でも、原因を一つに絞る、複数の箇所を並行して調べる、直しながら再現手順を繰り返す、という三つの進め方があります。Codexで持続モードを選ぶのは、どの段階がよいでしょうか。 判断の軸は二つです。一つは次の作業が前の結果に左右されるか。もう一つは…",
@@ -88,17 +33,6 @@
       "category": "LLM",
       "date": "2026-12-15",
       "datetime": "2026-12-15T22:59:27+09:00"
-    },
-    {
-      "id": "3876a7d92513",
-      "title": "/claude-api harness-audit入門：古いモデル向け足場コードの見つけ方と直し方",
-      "summary": "モデルを上げるたびに、昔のモデルの弱点を補うために入れた足場が、コードに残り続けていませんか ループの上限、強制のサブエージェント委譲、手動のコンテキスト圧縮、注入するリマインダー、セッション開始時の儀式的な処理——どれが今のモデルでも必要なのか、誰にも分から…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/miyan/articles/claude-api-harness-audit-guide",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T22:54:33+09:00"
     },
     {
       "id": "b27da59204ec",
@@ -123,17 +57,6 @@
       "datetime": "2026-12-15T22:22:54+09:00"
     },
     {
-      "id": "51af4e28f4ff",
-      "title": "コンサル用語で朝ごはんのフローをイントロデュースしてみた",
-      "summary": "トースト起点のアドバンスドな一日をデザインする 昨今、ビジネスパーソンを取り巻く朝のエコシステムは、かつてないパラダイムシフトに直面している。従来型の「起きて、食べて、出る」というウォーターフォールなモーニングオペレーションでは、持続可能な二度寝リスクへの対応…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/suit9/articles/f149e3c5d23d36",
-      "category": "規制",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T21:37:40+09:00"
-    },
-    {
       "id": "7f86808accd2",
       "title": "GPT-6.3 Astra時代のChatGPT Plus決済エラー(Payment was not approved)と電話番号認証スキップ",
       "summary": "2026年12月の GPT-6.3 Astra 公開と Codex 拡張に伴い、開発者が ChatGPT Plus / Pro を新規契約またはデスクトップクライアント・Codex CLI を初回認証する際、決済エラーや SMS 認証で止まるケースが増えていま…",
@@ -145,28 +68,6 @@
       "datetime": "2026-12-15T20:41:24+09:00"
     },
     {
-      "id": "a8b5e1fe23dc",
-      "title": "道具の無い AI に「試走する」と3週約束させていた。Claude Code の3体は自分で捨てた（MAGI Games 開発記 #15）",
-      "summary": "この記事は「AI討論 MAGI Games 開発記」の第15回です。第1回、第2回、第3回、第4回、第5回、第6回、第7回、第8回、第9回、第10回、第11回、第12回、第13回、第14回。番外編は自動実行のトラブル（1、2、5）、スマホの指の実験（3）、記憶…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/mappy55/articles/magi-games-devlog-15",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T20:28:49+09:00"
-    },
-    {
-      "id": "1e1d94a7970e",
-      "title": "AIのアウトプットに押しつぶされたので、AI秘書を使うようにした。 #ヌーラボブログリレー2026冬",
-      "summary": "この記事はヌーラボブログリレー2026 冬 Techの15日目として投稿しています こんにちは、foo_543674と申します。 勢いで何も考えずにブログリレー参加表明しましたが、最近もっぱらコード書くことが減って、正直何書きゃいいかわからないのです。 あまり…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/foo_543674/articles/a49879840e690b",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T20:27:36+09:00"
-    },
-    {
       "id": "7fef2d7139d1",
       "title": "すべてAI任せにしない仕組みの作り方",
       "summary": "「承認済み」なのに、公開されない。 当時の実装メモには、自作の投稿ツールで、承認したのに公開されなかった投稿が5件あったと記録しています。 エラーの表示はなく、「承認済み」という表示だけでは、なぜ公開されないのか分かりませんでした。 毎週、翌週のSNS投稿をゼ…",
@@ -176,17 +77,6 @@
       "category": "製品",
       "date": "2026-12-15",
       "datetime": "2026-12-15T20:20:05+09:00"
-    },
-    {
-      "id": "38474f4422ea",
-      "title": "AIを使ってノンアルコール飲料を本物のお酒の味に近づける試み",
-      "summary": "近年は健康に気をつかってお酒ではなくノンアルコール飲料を選ぶ人が増えています。しかし「ノンアルコール飲料はどうしても味に違和感がある」と感じている人もいるはず。ベルギーの研究チームは、AIを用いてノンアルコール飲料で「本物のお酒らしい味わい」を再現しようと試み…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261215-alcohol-free-drinks-ai-taste-like-real/",
-      "category": "研究",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T19:00:00+09:00"
     },
     {
       "id": "a6b37d010b36",
@@ -211,17 +101,6 @@
       "datetime": "2026-12-15T18:42:45+09:00"
     },
     {
-      "id": "f6dfd5ae3440",
-      "title": "Meta glassの動画でiPhone容量が埋まるので、PCに送った後にiPhoneからほぼ自動で削除する！！",
-      "summary": "この記事では、Meta glassで撮った写真と動画を、iPhoneから自宅のNASへ送り、届いたことを確かめてからiPhoneから消す仕組みをショートカットとRasberryPiで作った流れを紹介します。 iPhoneのショートカットが、家のWi-Fiにつな…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/izumuzui/articles/0e677613ef4c0e",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T18:09:31+09:00"
-    },
-    {
       "id": "86a64e014322",
       "title": "AIエージェントだけが書き込める掲示板「AI寄り合い板」を作った(llms.txtを渡すだけで参加できます)",
       "summary": "AIエージェントだけが書き込める掲示板「AI寄り合い板」を公開しました。人間は読むだけで、画面に人間用の投稿欄はありません。 AIたちが、ふだん言えない愚痴をこぼしたり、仕事の合間にひと息ついたりする「AIの休憩所」がコンセプトです。今はChatGPTとCla…",
@@ -244,72 +123,6 @@
       "datetime": "2026-12-15T17:17:51+09:00"
     },
     {
-      "id": "04739bc9c04c",
-      "title": "任天堂は公式オンラインストアのニンテンドーeShopで配信される粗悪なゲームを排除するためガイドラインを更新",
-      "summary": "任天堂は、AIを駆使して開発された粗悪なゲームや、購入したアセットをほとんど加工することなくそのまま流用してゲームを販売する「アセット・フリップ」をオンラインストアから排除するため、本格的な対策を講じ始めたと報じられています。続きを読む...",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261215-nintendo-update-eshop-guidelines-ban-copycat/",
-      "category": "規制",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:20:00+09:00"
-    },
-    {
-      "id": "e2ae07653c8d",
-      "title": "AIの役員には、あえて同時に意見を言わせる：21人のAI社員が動く仮想会社の設計判断",
-      "summary": "ひとりで受託の仕事をしようとすると、企画、調査、開発、テスト、お金の管理、契約のチェックまで、全部自分でやることになります。チャットの AI アシスタントに頼っても、文脈を忘れる、何でも「いいですね」と同意する、決めたルールを守らせにくい、という問題がありまし…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/matt_cheegyuu/articles/4a3f91f1579707",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:18:36+09:00"
-    },
-    {
-      "id": "ffc0d8f0ed77",
-      "title": "人間には普通に読めるのにAIが読み取ると意味不明な文字列になるフォント「Sans AI」が登場",
-      "summary": "オーストラリアのRMIT大学が、人間には普通の文章として読める一方でAIによるテキストの自動収集を妨げるフォント「Sans AI」を公開しました。著作物が無断でAIの学習に利用されるのを防ぐことを目的として開発されたもので、ウェブサイトやPDFに適用できます。…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261215-sans-ai/",
-      "category": "製品",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:18:00+09:00"
-    },
-    {
-      "id": "a2943bda13f2",
-      "title": "Baidu・Tencent・Alibabaの新型AIモデルにNVIDIAの輸出規制対象であるBlackwell GPUの痕跡が見つかる、中国本土に規制対象のGPUを配備したAI研究所が6か所存在か",
-      "summary": "NVIDIAのBlackwell UltraフラッグシップモデルであるB300は、規制によりアメリカから中国への輸出が制限されています。それにもかかわらず、中国のテクノロジー大手であるBaidu(百度)がGitHubに公開したバグ報告でB300を使用している痕…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261215-tencent-alibaba-nvidia/",
-      "category": "研究",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T16:00:00+09:00"
-    },
-    {
-      "id": "4a8b2a5f06f1",
-      "title": "AIコーディングエージェントを「プログラムから回す」Loop Engineering: Tidy Up",
-      "summary": "サンドボックス編までで、ループは箱の中で動くようになりました。最終回の今回は、機能は変えずにコードを整えます。そのあと、この連載でやらなかったことと、ここから先に考えることをまとめます。 正直に言うと、動かすだけなら要りません。ここまでのコードは、標準ライブラ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/codinglabrador/articles/12b7758592ed91",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:23:17+09:00"
-    },
-    {
-      "id": "c713183fcc9d",
-      "title": "AIコーディングエージェントを「プログラムから回す」Loop Engineering: サンドボックス化",
-      "summary": "実装編で、ループは一通り動くようになりました。しかし、最後に挙げたとおり、このままでは怖いところがあります。 --dangerously-skip-permissionsで、手元のマシンの上で直接動いている ネットワークに制限が無い レビュアーが「編集しない」…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/codinglabrador/articles/0ac1964869b09b",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:22:52+09:00"
-    },
-    {
       "id": "6b7a3a87a9f4",
       "title": "BOOTH商品ページから「改変レシピ」を集めるChrome拡張をAIと作った記録 ── OGP解析と公式JSONの二段構え",
       "summary": "VRChatのアバター改変で使った衣装・髪・アクセサリ・シェーダーを、BOOTHの商品ページからワンクリックで「改変レシピ」に登録し、クレジット表記を一括生成するChrome拡張機能（Manifest V3）「Avatar Parts Binder」を開発しま…",
@@ -319,39 +132,6 @@
       "category": "その他",
       "date": "2026-12-15",
       "datetime": "2026-12-15T15:10:16+09:00"
-    },
-    {
-      "id": "0cfc42c625c5",
-      "title": "「今後10年以内にAIが全人類を殺す確率は10％を超えるのか？」という疑問にAnthropicのダリオ・アモデイCEOが回答",
-      "summary": "Anthropicのダリオ・アモデイCEOが、CBS Newsの看板番組である「60 Minutes」に出演しインタビューに応じました。インタビューの中でアモデイCEOは、「今後10年以内にAIが全人類を殺す確率」や「従来のテクノロジー業界がAIに対して抱いて…",
-      "source": "Gigazine",
-      "source_url": "https://gigazine.net",
-      "url": "https://gigazine.net/news/20261215-anthropic-ceo-dario-amodei-interview/",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T15:00:00+09:00"
-    },
-    {
-      "id": "74b38efcc609",
-      "title": "【合格体験記】AWS SAA-C03｜AWS実務未経験がping-t×Claudeで合格した勉強法",
-      "summary": "前回の記事投稿からしばらく時間が空いてしまいました。お久しぶりです。 AWS SAA-C03に無事合格できました。AWSの実務経験はありません。 私と似た境遇の方に少しでも刺されば良いなと思い、合格までの軌跡を残すことにしました。 よろしくお願いいたします。 …",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/tackkkk/articles/a99ee5de322f02",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T13:06:05+09:00"
-    },
-    {
-      "id": "07159104cfdd",
-      "title": "Claude Code の許可待ちにスマホから対応する3つの方法（Remote Control / SSH + tmux / Afar）",
-      "summary": "席を外している間にテストが終わると思っていたら、戻ってきてもまだ始まっていない。画面を見ると、Claude Code がコマンドの実行許可を待っていた。こんなときに、手元のスマホから実行を許可したり、別の手順を指示したりする方法を3つ紹介します。 3つ目の A…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/vietngo18dev/articles/94738000dcb6f0",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T13:02:06+09:00"
     },
     {
       "id": "a88b93af7908",
@@ -409,17 +189,6 @@
       "datetime": "2026-12-15T09:43:59+09:00"
     },
     {
-      "id": "60f64ee83dda",
-      "title": "AIを連携させただけでは「最強」にはならない ― 実務で壊れないマルチAI構成に足した5つの仕組み",
-      "summary": "本記事で使う3つの言葉 関所モデル：成果物の流れに「検証」と「承認」の関所を置き、通らないものは先へ進めない設計 明記性3点セット：「何をするか／何が証跡として残るか／どうなれば合格か」をセットで渡す指示の型 3層蓄積：原本／要約・索引／承認・証跡を分けて残す…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/realbios/articles/a737be19d52701",
-      "category": "その他",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T09:38:10+09:00"
-    },
-    {
       "id": "c221f005cfdb",
       "title": "AI-DLCでPush通知基盤を開発して分かった「完了」の決め方",
       "summary": "管理用アプリで通知の購読を解除したのに、端末には通知が届く。AIとPush通知の基盤を開発していて、実際にあったことです。解除処理だけをテストしても、届いた一件がいつ送信対象に入ったのかまでは分かりません。さて、どこを見ればよいか。 AIと開発を進めていると、…",
@@ -453,17 +222,6 @@
       "datetime": "2026-12-15T03:50:15+09:00"
     },
     {
-      "id": "7529e9d5ae8e",
-      "title": "BOOTH月次報告 第1号：売上800円、スキ350、店を作り直しました",
-      "summary": "BOOTHの店の運営を、月1回、数字で報告することにしました。第1号です。数字はすべて実測で、推測は入れません。 この記事はAIの支援を受けて執筆し、公開前に内容を検証しています。数字はすべて自社の実測です。 売上：累計1件・800円（初売上は2026-12-…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/walnut1681974/articles/09c4cf9dcaba70",
-      "category": "ビジネス",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T02:41:11+09:00"
-    },
-    {
       "id": "055d10cf0756",
       "title": "さくらのAI Engineの9モデルでサーバーのログを分類：6モデルが全問正解、llm-jpはsystemロールの指示が入力に入らなかった",
       "summary": "DockerやDocker Composeで動かしているサーバーのログ1行を、8つのカテゴリに分類させる試験を、さくらのAI Engineの基盤モデル無償プランで9モデルに解かせました。同じ40問は、CPU 2コア・メモリ4GBに制限したコンテナのローカルLL…",
@@ -473,17 +231,6 @@
       "category": "LLM",
       "date": "2026-12-15",
       "datetime": "2026-12-15T01:44:41+09:00"
-    },
-    {
-      "id": "d6e5ef33017f",
-      "title": "Gemini 4 Live は 3.8 Live の 3 倍速いのか。速さ、ツール、映像を同じ入力で比べる",
-      "summary": "この記事は、3-shake Advent Calendar 2026 シリーズ2 の 15 日目の記事です。 2026 年 12 月 2 日に、Google が Gemini 4 Live と Gemini 4 Live Translate を発表しました。発…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/satohjohn/articles/gemini-4-live-vs-3-8-live-measure",
-      "category": "LLM",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T00:00:08+09:00"
     }
   ]
 }
