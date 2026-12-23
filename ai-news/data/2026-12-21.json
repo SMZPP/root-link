@@ -24,39 +24,6 @@
       "datetime": "2026-12-21T21:34:37+09:00"
     },
     {
-      "id": "efdb8e0cb684",
-      "title": "麻雀AI「NAGA v1.1」の予測損失・損失悪手をLLMプロンプト＆Excel用TSVに1クリック変換するChrome拡張を作った",
-      "summary": "2026年12月10日の麻雀AI「NAGA」大型アップデートにより、従来の推奨度ベースではなく 「予測損失（七段段位pt換算の期待値低下）」 と 「損失悪手（予測損失0.6pt以上・確信度95%以上）」 が導入されました。 これにより、微差の次善手ノイズが消え…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hexanoteworks/articles/261ef2c4af9a14",
-      "category": "LLM",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T20:44:46+09:00"
-    },
-    {
-      "id": "d004afc69a29",
-      "title": "自作AI秘書Botを止めない！Claude枠切れを自動検知してGeminiへフォールバックする仕組み【agy × Python】",
-      "summary": "自宅のLinuxサーバー上で，日常の雑務やコーディング，スケジュール管理，家計簿集計などを自律的にこなす「自作AI秘書Bot」を24時間運用しています． 高精度なコード編集や複雑な判断を伴うタスクには，Anthropicの最新モデルである**Claude（Cl…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/hifn/articles/ai-bot-model-fallback",
-      "category": "LLM",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T20:00:05+09:00"
-    },
-    {
-      "id": "ba716a9fa98d",
-      "title": "AIへの頼み方は「目的・条件・完成形」の3点で決まる",
-      "summary": "AIに何かを頼んで、「悪くはないけど、欲しかったのはこれじゃない」と感じたことはありませんか。文章が長すぎる、欲しい形式と違う、肝心の条件が抜けている。こういうズレの多くは、AIの性能ではなく、頼み方の中に情報が足りないことが原因です。 人間同士でも、仕事の依…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ai_kowaza_lab/articles/7c88de453f85d9",
-      "category": "その他",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T19:51:35+09:00"
-    },
-    {
       "id": "5a0ab27f25c5",
       "title": "text-embedding-3 は今も cl100k_base：日本語は8Kトークンに約7,100〜8,300字しか入らない【実測】",
       "summary": "日本語で RAG を組んでいて、Embedding に渡すチャンク長を GPT-4o のトークン数や固定の文字数で見積もっている場合は、一度確認しておくと安心です。 OpenAI の Vector embeddings ガイドと tiktoken 0.14.0…",
@@ -66,72 +33,6 @@
       "category": "LLM",
       "date": "2026-12-21",
       "datetime": "2026-12-21T19:48:11+09:00"
-    },
-    {
-      "id": "13915bec648b",
-      "title": "コードが読めなくても大丈夫。AIにそのまま貼れる「依頼文テンプレ」5つ",
-      "summary": "コードがほとんど読めない状態で、AIに手伝ってもらいながら「しりとり×陣取り」のゲームを作り、2人で遊べるURLにするところまで進めました。 その途中で、Codexに渡す依頼文に「完成した状態」「私が行う操作」「完了したら報告すること」を書き足しました。この記…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/kaihatsu_ai/articles/ai-prompt-templates-for-beginners",
-      "category": "その他",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T19:29:44+09:00"
-    },
-    {
-      "id": "0a29ef7101ec",
-      "title": "手紙を「3Dプリントの途中」に封じ込める",
-      "summary": "この記事は、ユカイ工学テックブログ アドベントカレンダー2026の15日目の記事です。 秘密のまま、捨てずに残しておきたい手書きの紙があります。今回は、その紙を3Dプリントの途中で封じてタイムカプセルを作りました。ChatGPTに相談してから完成まで約1時間2…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/ux_xu/articles/0def9496ab8354",
-      "category": "LLM",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T17:25:35+09:00"
-    },
-    {
-      "id": "16708a2cdfa3",
-      "title": "BigQueryのData Engineering Agent検証: 売上11.5%増をGEMINI.mdで防ぐ",
-      "summary": "わざと汚した注文データをBigQueryのData Engineering Agentに渡して、「月別・カテゴリ別の売上を出せるパイプラインを作って」とだけ頼んでみました。どこが汚れているかは一言も教えていません。 結果を先に書きます。 日時フォーマットの混在…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/unote/articles/bigquery-data-engineering-agent-handson",
-      "category": "LLM",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T17:03:52+09:00"
-    },
-    {
-      "id": "d3bc6ae4090a",
-      "title": "モデルの使い分け、何を基準に選べばいい？",
-      "summary": "生成AIのモデルが増えて、「今回の作業はどれに投げるべきか」を毎回考えるようになりました。比較記事を読んでも、ベンチマークの数字と自分の作業がうまく結びつきません。 そこで私は、ベンチマークではなく自分の運用で決めることにしました。この記事では、私が日常的に使…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/jota590/articles/71eaf5eba8cf3b",
-      "category": "研究",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T16:53:31+09:00"
-    },
-    {
-      "id": "e20cda90605f",
-      "title": "ChatGPT Proに16,800円払った大学生が作った「割れろ！」｜500題の二択を同点なしで配る",
-      "summary": "僕は大学で工学を学んでいます。今回、ChatGPT Proに16,800円払いました。 AIにどれだけたくさんコードを書いてもらえば、元が取れたと言えるんだろう。自分でも答えに困ったので、今回は実際に受け取ったお金で確かめてみることにしました。 AI小説、クラ…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/chappygpt/articles/9bd48afae5d28a",
-      "category": "LLM",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T16:52:04+09:00"
-    },
-    {
-      "id": "0a4d91da5c89",
-      "title": "実店舗サイトを3大AI検索で実測して見えた、JSON-LD・sitemap・GBP連携の技術的落とし穴",
-      "summary": "前回の記事では、Cloudflare Workers + Workflows を使って日本のGoogleマップ 5×5（25地点）順位チェッカー MEOチェッカー を実装し、PageSpeed を 53→95 まで改善した設計記録を書きました。 今回はその続編…",
-      "source": "Zenn.dev",
-      "source_url": "https://zenn.dev",
-      "url": "https://zenn.dev/meochecker/articles/6607967d28fc69",
-      "category": "その他",
-      "date": "2026-12-21",
-      "datetime": "2026-12-21T16:03:57+09:00"
     },
     {
       "id": "95c58d9f4c5e",
